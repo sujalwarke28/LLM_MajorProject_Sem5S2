@@ -1,0 +1,363 @@
+query,query_topic,query_word_count,doc_id,grade,doc_title,doc_topic,abstract_word_count,length_band,counts_for_recall
+salt tolerant rice varieties,soil_salinity,4,AGRI-001,1,Impact of Soil Salinity on Rice Productivity,soil_salinity,162,short,no
+salt tolerant rice varieties,soil_salinity,4,AGRI-002,3,Development of Salt-Tolerant Rice Varieties,soil_salinity,282,very_long,yes
+salt tolerant rice varieties,soil_salinity,4,AGRI-013,1,Development of Pest-Resistant Rice Varieties,pest_resistance,169,short,no
+salt tolerant rice varieties,soil_salinity,4,AGRI-017,2,Seedling-Stage Salt Screening Protocols for Rice Breeding Programmes,soil_salinity,159,short,yes
+salt tolerant rice varieties,soil_salinity,4,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+salt tolerant rice varieties,soil_salinity,4,AGRI-021,2,Potassium-Sodium Selectivity as a Selection Trait in Cereal Breeding,soil_salinity,190,medium,yes
+salt tolerant rice varieties,soil_salinity,4,AGRI-024,1,Osmotic Adjustment and Ion Compartmentation in Salt-Stressed Crops,soil_salinity,179,medium,no
+salt tolerant rice varieties,soil_salinity,4,AGRI-029,3,Marker-Assisted Introgression of Salt-Tolerance Loci into Rice,soil_salinity,233,long,yes
+salt tolerant rice varieties,soil_salinity,4,AGRI-030,2,Comparative Salinity Tolerance of Pulse and Oilseed Crops,soil_salinity,226,long,yes
+salt tolerant rice varieties,soil_salinity,4,AGRI-061,0,Equity of Water Distribution between Head and Tail Reaches,irrigation,263,long,no
+soil salinity measurement and mapping,soil_salinity,5,AGRI-001,1,Impact of Soil Salinity on Rice Productivity,soil_salinity,162,short,no
+soil salinity measurement and mapping,soil_salinity,5,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+soil salinity measurement and mapping,soil_salinity,5,AGRI-016,3,Rapid Field Assessment of Soil Salinity Using Electromagnetic Induction,soil_salinity,166,short,yes
+soil salinity measurement and mapping,soil_salinity,5,AGRI-020,3,Spatial Mapping of Salt-Affected Soils for Land-Use Planning,soil_salinity,196,medium,yes
+soil salinity measurement and mapping,soil_salinity,5,AGRI-026,1,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,no
+soil salinity measurement and mapping,soil_salinity,5,AGRI-031,1,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,no
+soil salinity measurement and mapping,soil_salinity,5,AGRI-032,2,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,yes
+soil salinity measurement and mapping,soil_salinity,5,AGRI-064,2,Irrigation Water Quality Classification and Crop Suitability,irrigation,264,long,yes
+soil salinity measurement and mapping,soil_salinity,5,AGRI-074,0,Intercropping Cereal and Legume Systems for Land Productivity,crop_productivity,206,medium,no
+soil salinity measurement and mapping,soil_salinity,5,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-018,3,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,yes
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-020,1,Spatial Mapping of Salt-Affected Soils for Land-Use Planning,soil_salinity,196,medium,no
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-023,2,Organic Matter Addition and Aggregate Stability in Sodic Soils,soil_salinity,187,medium,yes
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-027,1,Subsurface Drainage Design for Waterlogged Saline Farmland,soil_salinity,257,long,no
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-028,2,Halophyte-Based Phytoremediation of Saline Agricultural Soils,soil_salinity,241,long,yes
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-031,1,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,no
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-032,3,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,yes
+sodic soil reclamation gypsum,soil_salinity,4,AGRI-035,0,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,no
+salinity effects on crop yield,soil_salinity,5,AGRI-001,3,Impact of Soil Salinity on Rice Productivity,soil_salinity,162,short,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-002,2,Development of Salt-Tolerant Rice Varieties,soil_salinity,282,very_long,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-016,1,Rapid Field Assessment of Soil Salinity Using Electromagnetic Induction,soil_salinity,166,short,no
+salinity effects on crop yield,soil_salinity,5,AGRI-017,1,Seedling-Stage Salt Screening Protocols for Rice Breeding Programmes,soil_salinity,159,short,no
+salinity effects on crop yield,soil_salinity,5,AGRI-019,2,Salinity Effects on Wheat Germination and Early Establishment,soil_salinity,153,short,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-020,1,Spatial Mapping of Salt-Affected Soils for Land-Use Planning,soil_salinity,196,medium,no
+salinity effects on crop yield,soil_salinity,5,AGRI-021,2,Potassium-Sodium Selectivity as a Selection Trait in Cereal Breeding,soil_salinity,190,medium,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-022,2,Leaching Fraction Requirements under Saline Irrigation Water,soil_salinity,196,medium,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-024,2,Osmotic Adjustment and Ion Compartmentation in Salt-Stressed Crops,soil_salinity,179,medium,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-025,3,Yield Gap Analysis on Salt-Affected Agricultural Land,soil_salinity,194,medium,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-026,2,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-027,1,Subsurface Drainage Design for Waterlogged Saline Farmland,soil_salinity,257,long,no
+salinity effects on crop yield,soil_salinity,5,AGRI-028,2,Halophyte-Based Phytoremediation of Saline Agricultural Soils,soil_salinity,241,long,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-029,1,Marker-Assisted Introgression of Salt-Tolerance Loci into Rice,soil_salinity,233,long,no
+salinity effects on crop yield,soil_salinity,5,AGRI-030,2,Comparative Salinity Tolerance of Pulse and Oilseed Crops,soil_salinity,226,long,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-031,1,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,no
+salinity effects on crop yield,soil_salinity,5,AGRI-032,2,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,yes
+salinity effects on crop yield,soil_salinity,5,AGRI-064,1,Irrigation Water Quality Classification and Crop Suitability,irrigation,264,long,no
+salinity effects on crop yield,soil_salinity,5,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+salinity effects on crop yield,soil_salinity,5,AGRI-092,0,Light Trap Networks for Pest Outbreak Early Warning,pest_resistance,220,medium,no
+drainage of waterlogged saline land,soil_salinity,5,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+drainage of waterlogged saline land,soil_salinity,5,AGRI-018,1,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+drainage of waterlogged saline land,soil_salinity,5,AGRI-022,2,Leaching Fraction Requirements under Saline Irrigation Water,soil_salinity,196,medium,yes
+drainage of waterlogged saline land,soil_salinity,5,AGRI-026,1,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,no
+drainage of waterlogged saline land,soil_salinity,5,AGRI-027,3,Subsurface Drainage Design for Waterlogged Saline Farmland,soil_salinity,257,long,yes
+drainage of waterlogged saline land,soil_salinity,5,AGRI-031,2,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,yes
+drainage of waterlogged saline land,soil_salinity,5,AGRI-032,2,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,yes
+drainage of waterlogged saline land,soil_salinity,5,AGRI-035,0,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,no
+drainage of waterlogged saline land,soil_salinity,5,AGRI-060,1,Conjunctive Use of Canal Water and Groundwater,irrigation,264,long,no
+drainage of waterlogged saline land,soil_salinity,5,AGRI-061,1,Equity of Water Distribution between Head and Tail Reaches,irrigation,263,long,no
+drought resistant wheat breeding,drought_resistance,4,AGRI-004,3,Development of Drought-Resistant Wheat Varieties,drought_resistance,155,short,yes
+drought resistant wheat breeding,drought_resistance,4,AGRI-019,1,Salinity Effects on Wheat Germination and Early Establishment,soil_salinity,153,short,no
+drought resistant wheat breeding,drought_resistance,4,AGRI-033,1,Root Depth and Architecture in Drought-Adapted Sorghum,drought_resistance,174,short,no
+drought resistant wheat breeding,drought_resistance,4,AGRI-035,2,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,yes
+drought resistant wheat breeding,drought_resistance,4,AGRI-038,1,Sowing Date Adjustment as a Drought Avoidance Strategy,drought_resistance,210,medium,no
+drought resistant wheat breeding,drought_resistance,4,AGRI-041,1,Osmotic Adjustment Capacity in Drought-Tolerant Chickpea Lines,drought_resistance,198,medium,no
+drought resistant wheat breeding,drought_resistance,4,AGRI-043,2,Managed Stress Environments for Drought Phenotyping of Maize,drought_resistance,246,long,yes
+drought resistant wheat breeding,drought_resistance,4,AGRI-046,2,Multi-Environment Trial Design for Drought-Tolerance Selection,drought_resistance,254,long,yes
+drought resistant wheat breeding,drought_resistance,4,AGRI-048,3,Terminal Drought and the Timing of Yield Loss in Wheat,drought_resistance,293,very_long,yes
+drought resistant wheat breeding,drought_resistance,4,AGRI-057,0,Treated Wastewater Reuse in Peri-Urban Agriculture,irrigation,192,medium,no
+stomatal response to water deficit,drought_resistance,5,AGRI-005,2,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,yes
+stomatal response to water deficit,drought_resistance,5,AGRI-024,2,Osmotic Adjustment and Ion Compartmentation in Salt-Stressed Crops,soil_salinity,179,medium,yes
+stomatal response to water deficit,drought_resistance,5,AGRI-033,1,Root Depth and Architecture in Drought-Adapted Sorghum,drought_resistance,174,short,no
+stomatal response to water deficit,drought_resistance,5,AGRI-034,3,Stomatal Conductance Responses to Progressive Soil Drying,drought_resistance,173,short,yes
+stomatal response to water deficit,drought_resistance,5,AGRI-035,1,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,no
+stomatal response to water deficit,drought_resistance,5,AGRI-041,1,Osmotic Adjustment Capacity in Drought-Tolerant Chickpea Lines,drought_resistance,198,medium,no
+stomatal response to water deficit,drought_resistance,5,AGRI-042,2,Transpiration Efficiency and Its Measurement in Field Crops,drought_resistance,199,medium,yes
+stomatal response to water deficit,drought_resistance,5,AGRI-047,3,Abscisic Acid Signalling and Stomatal Regulation under Water Deficit,drought_resistance,251,long,yes
+stomatal response to water deficit,drought_resistance,5,AGRI-061,0,Equity of Water Distribution between Head and Tail Reaches,irrigation,263,long,no
+drought phenotyping and screening methods,drought_resistance,5,AGRI-004,1,Development of Drought-Resistant Wheat Varieties,drought_resistance,155,short,no
+drought phenotyping and screening methods,drought_resistance,5,AGRI-017,1,Seedling-Stage Salt Screening Protocols for Rice Breeding Programmes,soil_salinity,159,short,no
+drought phenotyping and screening methods,drought_resistance,5,AGRI-034,1,Stomatal Conductance Responses to Progressive Soil Drying,drought_resistance,173,short,no
+drought phenotyping and screening methods,drought_resistance,5,AGRI-035,3,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,yes
+drought phenotyping and screening methods,drought_resistance,5,AGRI-041,2,Osmotic Adjustment Capacity in Drought-Tolerant Chickpea Lines,drought_resistance,198,medium,yes
+drought phenotyping and screening methods,drought_resistance,5,AGRI-042,2,Transpiration Efficiency and Its Measurement in Field Crops,drought_resistance,199,medium,yes
+drought phenotyping and screening methods,drought_resistance,5,AGRI-043,3,Managed Stress Environments for Drought Phenotyping of Maize,drought_resistance,246,long,yes
+drought phenotyping and screening methods,drought_resistance,5,AGRI-046,2,Multi-Environment Trial Design for Drought-Tolerance Selection,drought_resistance,254,long,yes
+drought phenotyping and screening methods,drought_resistance,5,AGRI-052,0,Tube Well Density and Aquifer Drawdown in Intensive Farming,irrigation,164,short,no
+water stress and crop productivity,drought_resistance,5,AGRI-004,1,Development of Drought-Resistant Wheat Varieties,drought_resistance,155,short,no
+water stress and crop productivity,drought_resistance,5,AGRI-005,3,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-006,1,Climate-Resilient Agricultural Cultivation Techniques,drought_resistance,199,medium,no
+water stress and crop productivity,drought_resistance,5,AGRI-012,1,Climate Change and Agricultural Production,crop_productivity,285,very_long,no
+water stress and crop productivity,drought_resistance,5,AGRI-033,2,Root Depth and Architecture in Drought-Adapted Sorghum,drought_resistance,174,short,yes
+water stress and crop productivity,drought_resistance,5,AGRI-034,2,Stomatal Conductance Responses to Progressive Soil Drying,drought_resistance,173,short,yes
+water stress and crop productivity,drought_resistance,5,AGRI-036,2,Mulching Effects on Soil Water Retention in Rainfed Fields,drought_resistance,169,short,yes
+water stress and crop productivity,drought_resistance,5,AGRI-037,2,Deficit Irrigation Strategies for Water-Limited Cereal Production,drought_resistance,206,medium,yes
+water stress and crop productivity,drought_resistance,5,AGRI-038,1,Sowing Date Adjustment as a Drought Avoidance Strategy,drought_resistance,210,medium,no
+water stress and crop productivity,drought_resistance,5,AGRI-040,3,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,yes
+water stress and crop productivity,drought_resistance,5,AGRI-041,1,Osmotic Adjustment Capacity in Drought-Tolerant Chickpea Lines,drought_resistance,198,medium,no
+water stress and crop productivity,drought_resistance,5,AGRI-042,2,Transpiration Efficiency and Its Measurement in Field Crops,drought_resistance,199,medium,yes
+water stress and crop productivity,drought_resistance,5,AGRI-043,1,Managed Stress Environments for Drought Phenotyping of Maize,drought_resistance,246,long,no
+water stress and crop productivity,drought_resistance,5,AGRI-044,2,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-047,2,Abscisic Acid Signalling and Stomatal Regulation under Water Deficit,drought_resistance,251,long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-048,2,Terminal Drought and the Timing of Yield Loss in Wheat,drought_resistance,293,very_long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-049,2,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-080,2,Rainfall Variability and the Stability of Cereal Production,crop_productivity,263,long,yes
+water stress and crop productivity,drought_resistance,5,AGRI-081,1,"Attributing Yield Loss between Pests, Nutrients and Water",crop_productivity,261,long,no
+water stress and crop productivity,drought_resistance,5,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+water stress and crop productivity,drought_resistance,5,AGRI-089,0,Scouting Protocols and Sampling Error in Pest Assessment,pest_resistance,220,medium,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-005,1,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-006,3,Climate-Resilient Agricultural Cultivation Techniques,drought_resistance,199,medium,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-012,2,Climate Change and Agricultural Production,crop_productivity,285,very_long,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-033,1,Root Depth and Architecture in Drought-Adapted Sorghum,drought_resistance,174,short,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-036,2,Mulching Effects on Soil Water Retention in Rainfed Fields,drought_resistance,169,short,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-038,2,Sowing Date Adjustment as a Drought Avoidance Strategy,drought_resistance,210,medium,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-039,2,Seasonal Forecast Information and Rainfed Cropping Decisions,drought_resistance,206,medium,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-040,2,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-044,2,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-045,2,"Drought Risk, Crop Insurance and Farmer Adaptation Choices",drought_resistance,260,long,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-046,1,Multi-Environment Trial Design for Drought-Tolerance Selection,drought_resistance,254,long,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-049,3,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-058,0,Subsurface Drip Irrigation Performance and Root Intrusion,irrigation,192,medium,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-070,1,Crop Rotation Effects on Soil-Borne Constraint Build-Up,crop_productivity,155,short,no
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-080,2,Rainfall Variability and the Stability of Cereal Production,crop_productivity,263,long,yes
+rainfed farming adaptation strategies,drought_resistance,4,AGRI-083,1,Determinants of Agricultural Productivity in Smallholder Systems,crop_productivity,299,very_long,no
+drip irrigation water saving,irrigation,4,AGRI-007,3,Drip Irrigation and Water Conservation,irrigation,161,short,yes
+drip irrigation water saving,irrigation,4,AGRI-008,1,Smart Irrigation Systems in Modern Agriculture,irrigation,288,very_long,no
+drip irrigation water saving,irrigation,4,AGRI-050,3,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,yes
+drip irrigation water saving,irrigation,4,AGRI-051,1,Soil Moisture Threshold Scheduling for Vegetable Crops,irrigation,171,short,no
+drip irrigation water saving,irrigation,4,AGRI-053,1,Fertigation Scheduling and Nitrogen Leaching Risk,irrigation,165,short,no
+drip irrigation water saving,irrigation,4,AGRI-054,1,Sprinkler versus Surface Irrigation for Field Crop Water Efficiency,irrigation,203,medium,no
+drip irrigation water saving,irrigation,4,AGRI-058,2,Subsurface Drip Irrigation Performance and Root Intrusion,irrigation,192,medium,yes
+drip irrigation water saving,irrigation,4,AGRI-065,2,"Micro-Irrigation Adoption: Economics, Subsidy and Persistence",irrigation,298,very_long,yes
+drip irrigation water saving,irrigation,4,AGRI-066,2,Basin-Scale Water Accounting and the Limits of Field Efficiency,irrigation,299,very_long,yes
+drip irrigation water saving,irrigation,4,AGRI-087,0,Insecticide Resistance Monitoring in Field Populations,pest_resistance,158,short,no
+smart irrigation sensors scheduling,irrigation,4,AGRI-007,1,Drip Irrigation and Water Conservation,irrigation,161,short,no
+smart irrigation sensors scheduling,irrigation,4,AGRI-008,3,Smart Irrigation Systems in Modern Agriculture,irrigation,288,very_long,yes
+smart irrigation sensors scheduling,irrigation,4,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+smart irrigation sensors scheduling,irrigation,4,AGRI-037,1,Deficit Irrigation Strategies for Water-Limited Cereal Production,drought_resistance,206,medium,no
+smart irrigation sensors scheduling,irrigation,4,AGRI-050,1,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+smart irrigation sensors scheduling,irrigation,4,AGRI-051,2,Soil Moisture Threshold Scheduling for Vegetable Crops,irrigation,171,short,yes
+smart irrigation sensors scheduling,irrigation,4,AGRI-055,2,Evapotranspiration-Based Irrigation Control Using Weather Data,irrigation,208,medium,yes
+smart irrigation sensors scheduling,irrigation,4,AGRI-058,2,Subsurface Drip Irrigation Performance and Root Intrusion,irrigation,192,medium,yes
+smart irrigation sensors scheduling,irrigation,4,AGRI-059,2,Low-Cost Automation for Smallholder Irrigation Systems,irrigation,207,medium,yes
+smart irrigation sensors scheduling,irrigation,4,AGRI-062,3,Sensor Reliability and Fallback Behaviour in Automated Irrigation,irrigation,261,long,yes
+groundwater depletion management,irrigation,3,AGRI-009,3,Groundwater Management for Sustainable Farming,irrigation,212,medium,yes
+groundwater depletion management,irrigation,3,AGRI-026,1,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,no
+groundwater depletion management,irrigation,3,AGRI-031,1,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,no
+groundwater depletion management,irrigation,3,AGRI-052,3,Tube Well Density and Aquifer Drawdown in Intensive Farming,irrigation,164,short,yes
+groundwater depletion management,irrigation,3,AGRI-056,2,Participatory Groundwater Monitoring in Shared Aquifers,irrigation,203,medium,yes
+groundwater depletion management,irrigation,3,AGRI-060,2,Conjunctive Use of Canal Water and Groundwater,irrigation,264,long,yes
+groundwater depletion management,irrigation,3,AGRI-063,2,"Energy Subsidies, Pumping Costs and Groundwater Extraction",irrigation,264,long,yes
+groundwater depletion management,irrigation,3,AGRI-066,1,Basin-Scale Water Accounting and the Limits of Field Efficiency,irrigation,299,very_long,no
+groundwater depletion management,irrigation,3,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+canal water distribution equity,irrigation,4,AGRI-009,1,Groundwater Management for Sustainable Farming,irrigation,212,medium,no
+canal water distribution equity,irrigation,4,AGRI-031,2,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,yes
+canal water distribution equity,irrigation,4,AGRI-035,0,Chlorophyll Fluorescence as a Drought Screening Tool,drought_resistance,164,short,no
+canal water distribution equity,irrigation,4,AGRI-056,2,Participatory Groundwater Monitoring in Shared Aquifers,irrigation,203,medium,yes
+canal water distribution equity,irrigation,4,AGRI-060,2,Conjunctive Use of Canal Water and Groundwater,irrigation,264,long,yes
+canal water distribution equity,irrigation,4,AGRI-061,3,Equity of Water Distribution between Head and Tail Reaches,irrigation,263,long,yes
+canal water distribution equity,irrigation,4,AGRI-063,1,"Energy Subsidies, Pumping Costs and Groundwater Extraction",irrigation,264,long,no
+canal water distribution equity,irrigation,4,AGRI-065,1,"Micro-Irrigation Adoption: Economics, Subsidy and Persistence",irrigation,298,very_long,no
+irrigation water quality and salinity,irrigation,5,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+irrigation water quality and salinity,irrigation,5,AGRI-022,3,Leaching Fraction Requirements under Saline Irrigation Water,soil_salinity,196,medium,yes
+irrigation water quality and salinity,irrigation,5,AGRI-026,1,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,no
+irrigation water quality and salinity,irrigation,5,AGRI-031,1,Integrated Management of Salt-Affected Irrigated Command Areas,soil_salinity,300,very_long,no
+irrigation water quality and salinity,irrigation,5,AGRI-032,2,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,yes
+irrigation water quality and salinity,irrigation,5,AGRI-053,1,Fertigation Scheduling and Nitrogen Leaching Risk,irrigation,165,short,no
+irrigation water quality and salinity,irrigation,5,AGRI-057,2,Treated Wastewater Reuse in Peri-Urban Agriculture,irrigation,192,medium,yes
+irrigation water quality and salinity,irrigation,5,AGRI-060,2,Conjunctive Use of Canal Water and Groundwater,irrigation,264,long,yes
+irrigation water quality and salinity,irrigation,5,AGRI-064,3,Irrigation Water Quality Classification and Crop Suitability,irrigation,264,long,yes
+irrigation water quality and salinity,irrigation,5,AGRI-089,0,Scouting Protocols and Sampling Error in Pest Assessment,pest_resistance,220,medium,no
+nitrogen use efficiency,crop_productivity,3,AGRI-011,2,Soil Nutrient Management and Crop Yield,crop_productivity,162,short,yes
+nitrogen use efficiency,crop_productivity,3,AGRI-053,2,Fertigation Scheduling and Nitrogen Leaching Risk,irrigation,165,short,yes
+nitrogen use efficiency,crop_productivity,3,AGRI-067,3,Split Nitrogen Application and Uptake Efficiency in Maize,crop_productivity,170,short,yes
+nitrogen use efficiency,crop_productivity,3,AGRI-071,3,Balanced Fertilisation and the Diminishing Return to Nitrogen,crop_productivity,211,medium,yes
+nitrogen use efficiency,crop_productivity,3,AGRI-073,1,Elevated Carbon Dioxide and Grain Protein Concentration,crop_productivity,196,medium,no
+nitrogen use efficiency,crop_productivity,3,AGRI-074,1,Intercropping Cereal and Legume Systems for Land Productivity,crop_productivity,206,medium,no
+nitrogen use efficiency,crop_productivity,3,AGRI-075,1,Micronutrient Deficiency Diagnosis in Intensive Cropping Systems,crop_productivity,202,medium,no
+nitrogen use efficiency,crop_productivity,3,AGRI-078,1,"Cropping Intensity, Residue Balance and Long-Term Soil Fertility",crop_productivity,261,long,no
+nitrogen use efficiency,crop_productivity,3,AGRI-082,2,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,yes
+nitrogen use efficiency,crop_productivity,3,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+yield gap analysis,crop_productivity,3,AGRI-010,2,Factors Influencing Agricultural Productivity,crop_productivity,293,very_long,yes
+yield gap analysis,crop_productivity,3,AGRI-025,2,Yield Gap Analysis on Salt-Affected Agricultural Land,soil_salinity,194,medium,yes
+yield gap analysis,crop_productivity,3,AGRI-040,1,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,no
+yield gap analysis,crop_productivity,3,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+yield gap analysis,crop_productivity,3,AGRI-068,3,Benchmarking Farm Yields against Experimental Station Yields,crop_productivity,165,short,yes
+yield gap analysis,crop_productivity,3,AGRI-072,3,Decomposing the Yield Gap into Management and Resource Components,crop_productivity,213,medium,yes
+yield gap analysis,crop_productivity,3,AGRI-076,2,Variability in Farmer Yields within a Single Agro-Ecology,crop_productivity,223,medium,yes
+yield gap analysis,crop_productivity,3,AGRI-081,1,"Attributing Yield Loss between Pests, Nutrients and Water",crop_productivity,261,long,no
+yield gap analysis,crop_productivity,3,AGRI-082,1,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,no
+yield gap analysis,crop_productivity,3,AGRI-083,2,Determinants of Agricultural Productivity in Smallholder Systems,crop_productivity,299,very_long,yes
+micronutrient deficiency in crops,crop_productivity,4,AGRI-011,2,Soil Nutrient Management and Crop Yield,crop_productivity,162,short,yes
+micronutrient deficiency in crops,crop_productivity,4,AGRI-061,0,Equity of Water Distribution between Head and Tail Reaches,irrigation,263,long,no
+micronutrient deficiency in crops,crop_productivity,4,AGRI-071,2,Balanced Fertilisation and the Diminishing Return to Nitrogen,crop_productivity,211,medium,yes
+micronutrient deficiency in crops,crop_productivity,4,AGRI-073,1,Elevated Carbon Dioxide and Grain Protein Concentration,crop_productivity,196,medium,no
+micronutrient deficiency in crops,crop_productivity,4,AGRI-075,3,Micronutrient Deficiency Diagnosis in Intensive Cropping Systems,crop_productivity,202,medium,yes
+micronutrient deficiency in crops,crop_productivity,4,AGRI-078,2,"Cropping Intensity, Residue Balance and Long-Term Soil Fertility",crop_productivity,261,long,yes
+micronutrient deficiency in crops,crop_productivity,4,AGRI-079,1,"Phosphorus Fixation, Soil pH and Fertiliser Placement",crop_productivity,260,long,no
+micronutrient deficiency in crops,crop_productivity,4,AGRI-082,1,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,no
+factors affecting crop productivity,crop_productivity,4,AGRI-005,1,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,no
+factors affecting crop productivity,crop_productivity,4,AGRI-010,3,Factors Influencing Agricultural Productivity,crop_productivity,293,very_long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-011,2,Soil Nutrient Management and Crop Yield,crop_productivity,162,short,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-012,2,Climate Change and Agricultural Production,crop_productivity,285,very_long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-025,2,Yield Gap Analysis on Salt-Affected Agricultural Land,soil_salinity,194,medium,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-049,1,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,no
+factors affecting crop productivity,crop_productivity,4,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+factors affecting crop productivity,crop_productivity,4,AGRI-068,2,Benchmarking Farm Yields against Experimental Station Yields,crop_productivity,165,short,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-070,1,Crop Rotation Effects on Soil-Borne Constraint Build-Up,crop_productivity,155,short,no
+factors affecting crop productivity,crop_productivity,4,AGRI-071,2,Balanced Fertilisation and the Diminishing Return to Nitrogen,crop_productivity,211,medium,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-072,2,Decomposing the Yield Gap into Management and Resource Components,crop_productivity,213,medium,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-074,1,Intercropping Cereal and Legume Systems for Land Productivity,crop_productivity,206,medium,no
+factors affecting crop productivity,crop_productivity,4,AGRI-076,2,Variability in Farmer Yields within a Single Agro-Ecology,crop_productivity,223,medium,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-078,2,"Cropping Intensity, Residue Balance and Long-Term Soil Fertility",crop_productivity,261,long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-079,1,"Phosphorus Fixation, Soil pH and Fertiliser Placement",crop_productivity,260,long,no
+factors affecting crop productivity,crop_productivity,4,AGRI-080,2,Rainfall Variability and the Stability of Cereal Production,crop_productivity,263,long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-081,2,"Attributing Yield Loss between Pests, Nutrients and Water",crop_productivity,261,long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-082,2,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-083,3,Determinants of Agricultural Productivity in Smallholder Systems,crop_productivity,299,very_long,yes
+factors affecting crop productivity,crop_productivity,4,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+heat stress and grain filling,crop_productivity,5,AGRI-005,1,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,no
+heat stress and grain filling,crop_productivity,5,AGRI-012,2,Climate Change and Agricultural Production,crop_productivity,285,very_long,yes
+heat stress and grain filling,crop_productivity,5,AGRI-048,2,Terminal Drought and the Timing of Yield Loss in Wheat,drought_resistance,293,very_long,yes
+heat stress and grain filling,crop_productivity,5,AGRI-052,0,Tube Well Density and Aquifer Drawdown in Intensive Farming,irrigation,164,short,no
+heat stress and grain filling,crop_productivity,5,AGRI-069,3,Night Temperature Rise and Grain Filling Duration,crop_productivity,163,short,yes
+heat stress and grain filling,crop_productivity,5,AGRI-073,2,Elevated Carbon Dioxide and Grain Protein Concentration,crop_productivity,196,medium,yes
+heat stress and grain filling,crop_productivity,5,AGRI-077,3,Heat Stress at Flowering and Spikelet Fertility,crop_productivity,217,medium,yes
+heat stress and grain filling,crop_productivity,5,AGRI-080,1,Rainfall Variability and the Stability of Cereal Production,crop_productivity,263,long,no
+pest resistant rice varieties,pest_resistance,4,AGRI-002,1,Development of Salt-Tolerant Rice Varieties,soil_salinity,282,very_long,no
+pest resistant rice varieties,pest_resistance,4,AGRI-013,3,Development of Pest-Resistant Rice Varieties,pest_resistance,169,short,yes
+pest resistant rice varieties,pest_resistance,4,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+pest resistant rice varieties,pest_resistance,4,AGRI-084,3,Antixenosis and Antibiosis as Resistance Mechanisms in Rice,pest_resistance,162,short,yes
+pest resistant rice varieties,pest_resistance,4,AGRI-088,2,Marker-Assisted Pyramiding of Bacterial Blight Resistance Genes,pest_resistance,201,medium,yes
+pest resistant rice varieties,pest_resistance,4,AGRI-091,2,Durability of Single-Gene Resistance under Pest Pressure,pest_resistance,225,medium,yes
+pest resistant rice varieties,pest_resistance,4,AGRI-093,1,Breeding for Multiple Pest Resistance and Trait Trade-Offs,pest_resistance,261,long,no
+pest resistant rice varieties,pest_resistance,4,AGRI-096,1,Refuge Strategies for Delaying Pest Adaptation to Resistant Varieties,pest_resistance,262,long,no
+pest resistant rice varieties,pest_resistance,4,AGRI-098,2,Host-Plant Resistance as the Foundation of Pest Management,pest_resistance,283,very_long,yes
+biological control natural enemies,pest_resistance,4,AGRI-014,1,Integrated Pest Management in Agriculture,pest_resistance,202,medium,no
+biological control natural enemies,pest_resistance,4,AGRI-015,3,Biological Pest Control and Sustainable Farming,pest_resistance,199,medium,yes
+biological control natural enemies,pest_resistance,4,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+biological control natural enemies,pest_resistance,4,AGRI-085,1,Economic Injury Levels and Spray Decision Thresholds,pest_resistance,165,short,no
+biological control natural enemies,pest_resistance,4,AGRI-086,2,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,yes
+biological control natural enemies,pest_resistance,4,AGRI-090,3,Conservation of Natural Enemies through Habitat Management,pest_resistance,209,medium,yes
+biological control natural enemies,pest_resistance,4,AGRI-095,2,Entomopathogenic Fungi as Biological Control Agents,pest_resistance,261,long,yes
+biological control natural enemies,pest_resistance,4,AGRI-099,2,"Pesticide Externalities, Natural Enemy Loss and Pest Resurgence",pest_resistance,290,very_long,yes
+biological control natural enemies,pest_resistance,4,AGRI-100,1,Integrated Pest Management in Intensive Cropping Systems,pest_resistance,297,very_long,no
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-013,2,Development of Pest-Resistant Rice Varieties,pest_resistance,169,short,yes
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-029,1,Marker-Assisted Introgression of Salt-Tolerance Loci into Rice,soil_salinity,233,long,no
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-051,0,Soil Moisture Threshold Scheduling for Vegetable Crops,irrigation,171,short,no
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-084,1,Antixenosis and Antibiosis as Resistance Mechanisms in Rice,pest_resistance,162,short,no
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-087,1,Insecticide Resistance Monitoring in Field Populations,pest_resistance,158,short,no
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-088,3,Marker-Assisted Pyramiding of Bacterial Blight Resistance Genes,pest_resistance,201,medium,yes
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-091,3,Durability of Single-Gene Resistance under Pest Pressure,pest_resistance,225,medium,yes
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-093,2,Breeding for Multiple Pest Resistance and Trait Trade-Offs,pest_resistance,261,long,yes
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-096,2,Refuge Strategies for Delaying Pest Adaptation to Resistant Varieties,pest_resistance,262,long,yes
+resistance durability and gene pyramiding,pest_resistance,5,AGRI-098,2,Host-Plant Resistance as the Foundation of Pest Management,pest_resistance,283,very_long,yes
+integrated pest management adoption,pest_resistance,4,AGRI-013,1,Development of Pest-Resistant Rice Varieties,pest_resistance,169,short,no
+integrated pest management adoption,pest_resistance,4,AGRI-014,3,Integrated Pest Management in Agriculture,pest_resistance,202,medium,yes
+integrated pest management adoption,pest_resistance,4,AGRI-015,2,Biological Pest Control and Sustainable Farming,pest_resistance,199,medium,yes
+integrated pest management adoption,pest_resistance,4,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+integrated pest management adoption,pest_resistance,4,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+integrated pest management adoption,pest_resistance,4,AGRI-085,2,Economic Injury Levels and Spray Decision Thresholds,pest_resistance,165,short,yes
+integrated pest management adoption,pest_resistance,4,AGRI-086,1,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+integrated pest management adoption,pest_resistance,4,AGRI-087,1,Insecticide Resistance Monitoring in Field Populations,pest_resistance,158,short,no
+integrated pest management adoption,pest_resistance,4,AGRI-089,2,Scouting Protocols and Sampling Error in Pest Assessment,pest_resistance,220,medium,yes
+integrated pest management adoption,pest_resistance,4,AGRI-090,2,Conservation of Natural Enemies through Habitat Management,pest_resistance,209,medium,yes
+integrated pest management adoption,pest_resistance,4,AGRI-092,2,Light Trap Networks for Pest Outbreak Early Warning,pest_resistance,220,medium,yes
+integrated pest management adoption,pest_resistance,4,AGRI-094,3,Integrated Pest Management Adoption and the Knowledge Barrier,pest_resistance,264,long,yes
+integrated pest management adoption,pest_resistance,4,AGRI-096,1,Refuge Strategies for Delaying Pest Adaptation to Resistant Varieties,pest_resistance,262,long,no
+integrated pest management adoption,pest_resistance,4,AGRI-097,1,Pest Surveillance Data Quality and Forecast Reliability,pest_resistance,258,long,no
+integrated pest management adoption,pest_resistance,4,AGRI-098,2,Host-Plant Resistance as the Foundation of Pest Management,pest_resistance,283,very_long,yes
+integrated pest management adoption,pest_resistance,4,AGRI-099,2,"Pesticide Externalities, Natural Enemy Loss and Pest Resurgence",pest_resistance,290,very_long,yes
+integrated pest management adoption,pest_resistance,4,AGRI-100,2,Integrated Pest Management in Intensive Cropping Systems,pest_resistance,297,very_long,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-014,2,Integrated Pest Management in Agriculture,pest_resistance,202,medium,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+pest monitoring and surveillance,pest_resistance,4,AGRI-085,2,Economic Injury Levels and Spray Decision Thresholds,pest_resistance,165,short,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-086,1,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+pest monitoring and surveillance,pest_resistance,4,AGRI-087,2,Insecticide Resistance Monitoring in Field Populations,pest_resistance,158,short,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-089,2,Scouting Protocols and Sampling Error in Pest Assessment,pest_resistance,220,medium,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-092,3,Light Trap Networks for Pest Outbreak Early Warning,pest_resistance,220,medium,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-094,1,Integrated Pest Management Adoption and the Knowledge Barrier,pest_resistance,264,long,no
+pest monitoring and surveillance,pest_resistance,4,AGRI-097,3,Pest Surveillance Data Quality and Forecast Reliability,pest_resistance,258,long,yes
+pest monitoring and surveillance,pest_resistance,4,AGRI-098,1,Host-Plant Resistance as the Foundation of Pest Management,pest_resistance,283,very_long,no
+water use efficiency,cross_topic,3,AGRI-004,2,Development of Drought-Resistant Wheat Varieties,drought_resistance,155,short,yes
+water use efficiency,cross_topic,3,AGRI-005,2,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,yes
+water use efficiency,cross_topic,3,AGRI-007,2,Drip Irrigation and Water Conservation,irrigation,161,short,yes
+water use efficiency,cross_topic,3,AGRI-008,1,Smart Irrigation Systems in Modern Agriculture,irrigation,288,very_long,no
+water use efficiency,cross_topic,3,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+water use efficiency,cross_topic,3,AGRI-036,2,Mulching Effects on Soil Water Retention in Rainfed Fields,drought_resistance,169,short,yes
+water use efficiency,cross_topic,3,AGRI-037,2,Deficit Irrigation Strategies for Water-Limited Cereal Production,drought_resistance,206,medium,yes
+water use efficiency,cross_topic,3,AGRI-040,3,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,yes
+water use efficiency,cross_topic,3,AGRI-042,3,Transpiration Efficiency and Its Measurement in Field Crops,drought_resistance,199,medium,yes
+water use efficiency,cross_topic,3,AGRI-044,2,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,yes
+water use efficiency,cross_topic,3,AGRI-049,1,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,no
+water use efficiency,cross_topic,3,AGRI-050,1,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+water use efficiency,cross_topic,3,AGRI-051,1,Soil Moisture Threshold Scheduling for Vegetable Crops,irrigation,171,short,no
+water use efficiency,cross_topic,3,AGRI-054,2,Sprinkler versus Surface Irrigation for Field Crop Water Efficiency,irrigation,203,medium,yes
+water use efficiency,cross_topic,3,AGRI-055,2,Evapotranspiration-Based Irrigation Control Using Weather Data,irrigation,208,medium,yes
+water use efficiency,cross_topic,3,AGRI-058,1,Subsurface Drip Irrigation Performance and Root Intrusion,irrigation,192,medium,no
+water use efficiency,cross_topic,3,AGRI-065,1,"Micro-Irrigation Adoption: Economics, Subsidy and Persistence",irrigation,298,very_long,no
+water use efficiency,cross_topic,3,AGRI-066,2,Basin-Scale Water Accounting and the Limits of Field Efficiency,irrigation,299,very_long,yes
+water use efficiency,cross_topic,3,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+sustainable farming practices,cross_topic,3,AGRI-003,2,Soil Salinity Management and Agricultural Sustainability,soil_salinity,215,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-006,3,Climate-Resilient Agricultural Cultivation Techniques,drought_resistance,199,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-009,2,Groundwater Management for Sustainable Farming,irrigation,212,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-012,1,Climate Change and Agricultural Production,crop_productivity,285,very_long,no
+sustainable farming practices,cross_topic,3,AGRI-014,1,Integrated Pest Management in Agriculture,pest_resistance,202,medium,no
+sustainable farming practices,cross_topic,3,AGRI-015,2,Biological Pest Control and Sustainable Farming,pest_resistance,199,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-023,1,Organic Matter Addition and Aggregate Stability in Sodic Soils,soil_salinity,187,medium,no
+sustainable farming practices,cross_topic,3,AGRI-028,1,Halophyte-Based Phytoremediation of Saline Agricultural Soils,soil_salinity,241,long,no
+sustainable farming practices,cross_topic,3,AGRI-044,2,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,yes
+sustainable farming practices,cross_topic,3,AGRI-049,2,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,yes
+sustainable farming practices,cross_topic,3,AGRI-056,1,Participatory Groundwater Monitoring in Shared Aquifers,irrigation,203,medium,no
+sustainable farming practices,cross_topic,3,AGRI-066,2,Basin-Scale Water Accounting and the Limits of Field Efficiency,irrigation,299,very_long,yes
+sustainable farming practices,cross_topic,3,AGRI-069,0,Night Temperature Rise and Grain Filling Duration,crop_productivity,163,short,no
+sustainable farming practices,cross_topic,3,AGRI-070,2,Crop Rotation Effects on Soil-Borne Constraint Build-Up,crop_productivity,155,short,yes
+sustainable farming practices,cross_topic,3,AGRI-074,2,Intercropping Cereal and Legume Systems for Land Productivity,crop_productivity,206,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-078,2,"Cropping Intensity, Residue Balance and Long-Term Soil Fertility",crop_productivity,261,long,yes
+sustainable farming practices,cross_topic,3,AGRI-082,2,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,yes
+sustainable farming practices,cross_topic,3,AGRI-083,1,Determinants of Agricultural Productivity in Smallholder Systems,crop_productivity,299,very_long,no
+sustainable farming practices,cross_topic,3,AGRI-087,0,Insecticide Resistance Monitoring in Field Populations,pest_resistance,158,short,no
+sustainable farming practices,cross_topic,3,AGRI-090,2,Conservation of Natural Enemies through Habitat Management,pest_resistance,209,medium,yes
+sustainable farming practices,cross_topic,3,AGRI-100,2,Integrated Pest Management in Intensive Cropping Systems,pest_resistance,297,very_long,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-005,2,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-008,1,Smart Irrigation Systems in Modern Agriculture,irrigation,288,very_long,no
+deficit irrigation scheduling,cross_topic,3,AGRI-037,3,Deficit Irrigation Strategies for Water-Limited Cereal Production,drought_resistance,206,medium,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-040,1,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,no
+deficit irrigation scheduling,cross_topic,3,AGRI-044,1,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,no
+deficit irrigation scheduling,cross_topic,3,AGRI-048,2,Terminal Drought and the Timing of Yield Loss in Wheat,drought_resistance,293,very_long,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-051,2,Soil Moisture Threshold Scheduling for Vegetable Crops,irrigation,171,short,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-055,2,Evapotranspiration-Based Irrigation Control Using Weather Data,irrigation,208,medium,yes
+deficit irrigation scheduling,cross_topic,3,AGRI-062,1,Sensor Reliability and Fallback Behaviour in Automated Irrigation,irrigation,261,long,no
+deficit irrigation scheduling,cross_topic,3,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+soil organic matter and fertility,cross_topic,5,AGRI-011,2,Soil Nutrient Management and Crop Yield,crop_productivity,162,short,yes
+soil organic matter and fertility,cross_topic,5,AGRI-023,2,Organic Matter Addition and Aggregate Stability in Sodic Soils,soil_salinity,187,medium,yes
+soil organic matter and fertility,cross_topic,5,AGRI-028,1,Halophyte-Based Phytoremediation of Saline Agricultural Soils,soil_salinity,241,long,no
+soil organic matter and fertility,cross_topic,5,AGRI-032,1,"Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",soil_salinity,294,very_long,no
+soil organic matter and fertility,cross_topic,5,AGRI-044,2,Conservation Tillage and Soil Water Storage in Semi-Arid Systems,drought_resistance,249,long,yes
+soil organic matter and fertility,cross_topic,5,AGRI-070,2,Crop Rotation Effects on Soil-Borne Constraint Build-Up,crop_productivity,155,short,yes
+soil organic matter and fertility,cross_topic,5,AGRI-071,1,Balanced Fertilisation and the Diminishing Return to Nitrogen,crop_productivity,211,medium,no
+soil organic matter and fertility,cross_topic,5,AGRI-078,3,"Cropping Intensity, Residue Balance and Long-Term Soil Fertility",crop_productivity,261,long,yes
+soil organic matter and fertility,cross_topic,5,AGRI-079,1,"Phosphorus Fixation, Soil pH and Fertiliser Placement",crop_productivity,260,long,no
+soil organic matter and fertility,cross_topic,5,AGRI-082,3,Soil Organic Carbon and Yield Response to Fertiliser,crop_productivity,259,long,yes
+soil organic matter and fertility,cross_topic,5,AGRI-086,0,Trichogramma Releases for Stem Borer Suppression,pest_resistance,169,short,no
+climate change impact on agriculture,cross_topic,5,AGRI-005,1,Effects of Water Stress on Crop Productivity,drought_resistance,286,very_long,no
+climate change impact on agriculture,cross_topic,5,AGRI-006,2,Climate-Resilient Agricultural Cultivation Techniques,drought_resistance,199,medium,yes
+climate change impact on agriculture,cross_topic,5,AGRI-012,3,Climate Change and Agricultural Production,crop_productivity,285,very_long,yes
+climate change impact on agriculture,cross_topic,5,AGRI-018,0,Gypsum Amendment Rates for Reclamation of Sodic Soils,soil_salinity,153,short,no
+climate change impact on agriculture,cross_topic,5,AGRI-026,2,Coastal Groundwater Salinisation and Shifting Cropping Patterns,soil_salinity,257,long,yes
+climate change impact on agriculture,cross_topic,5,AGRI-039,2,Seasonal Forecast Information and Rainfed Cropping Decisions,drought_resistance,206,medium,yes
+climate change impact on agriculture,cross_topic,5,AGRI-040,1,Water Productivity Comparison across Rainfed Cereal Systems,drought_resistance,192,medium,no
+climate change impact on agriculture,cross_topic,5,AGRI-045,2,"Drought Risk, Crop Insurance and Farmer Adaptation Choices",drought_resistance,260,long,yes
+climate change impact on agriculture,cross_topic,5,AGRI-048,1,Terminal Drought and the Timing of Yield Loss in Wheat,drought_resistance,293,very_long,no
+climate change impact on agriculture,cross_topic,5,AGRI-049,2,Integrated Drought Management for Smallholder Rainfed Systems,drought_resistance,300,very_long,yes
+climate change impact on agriculture,cross_topic,5,AGRI-050,0,Emitter Uniformity and Its Effect on Drip System Performance,irrigation,168,short,no
+climate change impact on agriculture,cross_topic,5,AGRI-069,2,Night Temperature Rise and Grain Filling Duration,crop_productivity,163,short,yes
+climate change impact on agriculture,cross_topic,5,AGRI-073,2,Elevated Carbon Dioxide and Grain Protein Concentration,crop_productivity,196,medium,yes
+climate change impact on agriculture,cross_topic,5,AGRI-077,2,Heat Stress at Flowering and Spikelet Fertility,crop_productivity,217,medium,yes
+climate change impact on agriculture,cross_topic,5,AGRI-080,2,Rainfall Variability and the Stability of Cereal Production,crop_productivity,263,long,yes
+climate change impact on agriculture,cross_topic,5,AGRI-083,1,Determinants of Agricultural Productivity in Smallholder Systems,crop_productivity,299,very_long,no
+climate change impact on agriculture,cross_topic,5,AGRI-100,1,Integrated Pest Management in Intensive Cropping Systems,pest_resistance,297,very_long,no

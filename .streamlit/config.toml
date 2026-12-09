@@ -1,0 +1,30 @@
+# AgriSearch Intelligence — Streamlit configuration
+#
+# The theme is pinned to light deliberately. The design specifies a dark navy
+# sidebar against a light main workspace; letting Streamlit follow the OS
+# colour scheme would invert the workspace and break the contrast the custom
+# stylesheet in src/ui.py is built around.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F6F8FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+primaryColor = "#60A5FA"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true

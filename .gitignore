@@ -1,0 +1,76 @@
+# ---- Secrets ----
+# .env holds a real LLM_API_KEY and must never be committed.
+# .env.example is the committed template and is explicitly re-included.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+credentials.json
+service-account*.json
+secrets.toml
+.streamlit/secrets.toml
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Build output (regenerate with: python scripts/build_index.py) ----
+# index_registry.json records absolute local source paths, so it is machine-
+# specific as well as regenerable. It is written alongside the vector store.
+vector_db/
+data/_corpus/index_registry.json
+
+# ---- Model cache ----
+.cache/
+models/
+
+# ---- Uploads (user-supplied PDFs, not part of the demo corpus) ----
+data/uploads/
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Tests / tooling ----
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Local agent / editor state ----
+.claude/
+.cursor/
+.aider*
+*.code-workspace
+
+# ---- Scratch ----
+*.bak
+*.orig
+*.rej
+scratch/
+tmp/

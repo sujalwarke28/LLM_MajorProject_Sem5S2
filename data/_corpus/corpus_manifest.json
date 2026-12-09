@@ -1,0 +1,2100 @@
+{
+  "generator": "scripts/generate_corpus_pdfs.py",
+  "authenticity": "SYNTHETIC DEMONSTRATION DOCUMENT - NOT A PUBLISHED RESEARCH PAPER",
+  "notice": "This document was generated programmatically for the AgriSearch Intelligence demonstration corpus. It is not a published research paper. No real authors, institutions, journals or DOIs are associated with it, and the quantitative values it contains are illustrative rather than measured. It must not be cited as scientific evidence.",
+  "document_count": 100,
+  "abstract_length_summary": {
+    "n_documents": 100,
+    "min_words": 153,
+    "max_words": 300,
+    "mean_words": 220.1,
+    "n_short_under_150": 0,
+    "n_local_short": 25
+  },
+  "band_distribution": {
+    "short": 25,
+    "medium": 35,
+    "long": 25,
+    "very_long": 15
+  },
+  "band_distribution_by_topic": {
+    "soil_salinity": {
+      "short": 5,
+      "medium": 7,
+      "long": 5,
+      "very_long": 3
+    },
+    "drought_resistance": {
+      "short": 5,
+      "medium": 7,
+      "long": 5,
+      "very_long": 3
+    },
+    "irrigation": {
+      "short": 5,
+      "medium": 7,
+      "long": 5,
+      "very_long": 3
+    },
+    "crop_productivity": {
+      "short": 5,
+      "medium": 7,
+      "long": 5,
+      "very_long": 3
+    },
+    "pest_resistance": {
+      "short": 5,
+      "medium": 7,
+      "long": 5,
+      "very_long": 3
+    }
+  },
+  "length_bands": {
+    "short": [
+      150,
+      175
+    ],
+    "medium": [
+      176,
+      225
+    ],
+    "long": [
+      226,
+      265
+    ],
+    "very_long": [
+      266,
+      300
+    ]
+  },
+  "documents": [
+    {
+      "doc_id": "AGRI-001",
+      "title": "Impact of Soil Salinity on Rice Productivity",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-001_impact_of_soil_salinity_on_rice_productivity.pdf",
+      "abstract_word_count": 162,
+      "intended_length_band": "short",
+      "keywords": [
+        "soil salinity",
+        "rice productivity",
+        "electrical conductivity",
+        "yield components",
+        "sodium toxicity",
+        "panicle initiation"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-002",
+      "title": "Development of Salt-Tolerant Rice Varieties",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-002_development_of_salt_tolerant_rice_varieties.pdf",
+      "abstract_word_count": 282,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "salt tolerance",
+        "rice breeding",
+        "marker-assisted selection",
+        "ion homeostasis",
+        "introgression",
+        "varietal development",
+        "abiotic stress"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-003",
+      "title": "Soil Salinity Management and Agricultural Sustainability",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-003_soil_salinity_management_and_agricultural_sustainability.pdf",
+      "abstract_word_count": 215,
+      "intended_length_band": "medium",
+      "keywords": [
+        "salinity management",
+        "soil reclamation",
+        "leaching",
+        "subsurface drainage",
+        "gypsum amendment",
+        "sodicity",
+        "agricultural sustainability"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-004",
+      "title": "Development of Drought-Resistant Wheat Varieties",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-004_development_of_drought_resistant_wheat_varieties.pdf",
+      "abstract_word_count": 155,
+      "intended_length_band": "short",
+      "keywords": [
+        "drought resistance",
+        "wheat breeding",
+        "terminal drought",
+        "canopy temperature",
+        "water use efficiency",
+        "yield stability"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-005",
+      "title": "Effects of Water Stress on Crop Productivity",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-005_effects_of_water_stress_on_crop_productivity.pdf",
+      "abstract_word_count": 286,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "water stress",
+        "crop productivity",
+        "deficit irrigation",
+        "stomatal conductance",
+        "water use efficiency",
+        "grain number",
+        "reproductive stage"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-006",
+      "title": "Climate-Resilient Agricultural Cultivation Techniques",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-006_climate_resilient_agricultural_cultivation_techniques.pdf",
+      "abstract_word_count": 199,
+      "intended_length_band": "medium",
+      "keywords": [
+        "climate resilience",
+        "conservation tillage",
+        "residue retention",
+        "crop diversification",
+        "planting date",
+        "yield stability",
+        "adaptation"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-007",
+      "title": "Drip Irrigation and Water Conservation",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-007_drip_irrigation_and_water_conservation.pdf",
+      "abstract_word_count": 161,
+      "intended_length_band": "short",
+      "keywords": [
+        "drip irrigation",
+        "water conservation",
+        "application efficiency",
+        "fertigation",
+        "distribution uniformity",
+        "basin water accounting"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-008",
+      "title": "Smart Irrigation Systems in Modern Agriculture",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-008_smart_irrigation_systems_in_modern_agriculture.pdf",
+      "abstract_word_count": 288,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "smart irrigation",
+        "soil moisture sensing",
+        "irrigation scheduling",
+        "evapotranspiration",
+        "automation",
+        "precision agriculture",
+        "sensor calibration"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-009",
+      "title": "Groundwater Management for Sustainable Farming",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-009_groundwater_management_for_sustainable_farming.pdf",
+      "abstract_word_count": 212,
+      "intended_length_band": "medium",
+      "keywords": [
+        "groundwater management",
+        "aquifer depletion",
+        "common-pool resource",
+        "managed aquifer recharge",
+        "volumetric pricing",
+        "energy subsidy",
+        "participatory governance"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-010",
+      "title": "Factors Influencing Agricultural Productivity",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-010_factors_influencing_agricultural_productivity.pdf",
+      "abstract_word_count": 293,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "agricultural productivity",
+        "yield gap",
+        "crop management",
+        "binding constraint",
+        "agricultural institutions",
+        "extension services",
+        "farm inputs"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-011",
+      "title": "Soil Nutrient Management and Crop Yield",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-011_soil_nutrient_management_and_crop_yield.pdf",
+      "abstract_word_count": 162,
+      "intended_length_band": "short",
+      "keywords": [
+        "nutrient management",
+        "nitrogen use efficiency",
+        "phosphorus availability",
+        "potassium deficiency",
+        "micronutrients",
+        "integrated nutrient management",
+        "crop yield"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-012",
+      "title": "Climate Change and Agricultural Production",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-012_climate_change_and_agricultural_production.pdf",
+      "abstract_word_count": 285,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "climate change",
+        "agricultural production",
+        "carbon dioxide fertilisation",
+        "heat stress",
+        "rainfall variability",
+        "adaptive capacity",
+        "food security"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-013",
+      "title": "Development of Pest-Resistant Rice Varieties",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-013_development_of_pest_resistant_rice_varieties.pdf",
+      "abstract_word_count": 169,
+      "intended_length_band": "short",
+      "keywords": [
+        "pest resistance",
+        "rice varieties",
+        "host plant resistance",
+        "antibiosis",
+        "gene pyramiding",
+        "resistance durability",
+        "biotype shift"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-014",
+      "title": "Integrated Pest Management in Agriculture",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-014_integrated_pest_management_in_agriculture.pdf",
+      "abstract_word_count": 202,
+      "intended_length_band": "medium",
+      "keywords": [
+        "integrated pest management",
+        "economic threshold",
+        "pest monitoring",
+        "natural enemies",
+        "biological control",
+        "pesticide reduction",
+        "crop rotation"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-015",
+      "title": "Biological Pest Control and Sustainable Farming",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-015_biological_pest_control_and_sustainable_farming.pdf",
+      "abstract_word_count": 199,
+      "intended_length_band": "medium",
+      "keywords": [
+        "biological control",
+        "natural enemies",
+        "conservation biological control",
+        "parasitoids",
+        "microbial agents",
+        "habitat management",
+        "sustainable farming"
+      ],
+      "has_full_sections": true,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-016",
+      "title": "Rapid Field Assessment of Soil Salinity Using Electromagnetic Induction",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-016_rapid_field_assessment_of_soil_salinity_using_electromagnetic_induction.pdf",
+      "abstract_word_count": 166,
+      "intended_length_band": "short",
+      "keywords": [
+        "soil salinity",
+        "electromagnetic induction",
+        "apparent electrical conductivity",
+        "salinity mapping",
+        "field calibration"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-017",
+      "title": "Seedling-Stage Salt Screening Protocols for Rice Breeding Programmes",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-017_seedling_stage_salt_screening_protocols_for_rice_breeding_programmes.pdf",
+      "abstract_word_count": 159,
+      "intended_length_band": "short",
+      "keywords": [
+        "salt tolerance screening",
+        "rice breeding",
+        "seedling stage",
+        "reproductive stage",
+        "selection protocol"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-018",
+      "title": "Gypsum Amendment Rates for Reclamation of Sodic Soils",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-018_gypsum_amendment_rates_for_reclamation_of_sodic_soils.pdf",
+      "abstract_word_count": 153,
+      "intended_length_band": "short",
+      "keywords": [
+        "sodic soil",
+        "gypsum",
+        "soil reclamation",
+        "exchangeable sodium percentage",
+        "drainage"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-019",
+      "title": "Salinity Effects on Wheat Germination and Early Establishment",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-019_salinity_effects_on_wheat_germination_and_early_establishment.pdf",
+      "abstract_word_count": 153,
+      "intended_length_band": "short",
+      "keywords": [
+        "wheat germination",
+        "crop establishment",
+        "surface salinity",
+        "seedbed management",
+        "emergence uniformity"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-020",
+      "title": "Spatial Mapping of Salt-Affected Soils for Land-Use Planning",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-020_spatial_mapping_of_salt_affected_soils_for_land_use_planning.pdf",
+      "abstract_word_count": 196,
+      "intended_length_band": "medium",
+      "keywords": [
+        "salinity mapping",
+        "land-use planning",
+        "topography",
+        "drainage position",
+        "crop allocation",
+        "reclamation priority"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-021",
+      "title": "Potassium-Sodium Selectivity as a Selection Trait in Cereal Breeding",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-021_potassium_sodium_selectivity_as_a_selection_trait_in_cereal_breeding.pdf",
+      "abstract_word_count": 190,
+      "intended_length_band": "medium",
+      "keywords": [
+        "potassium sodium ratio",
+        "salt tolerance",
+        "cereal breeding",
+        "physiological selection",
+        "early generation screening"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-022",
+      "title": "Leaching Fraction Requirements under Saline Irrigation Water",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-022_leaching_fraction_requirements_under_saline_irrigation_water.pdf",
+      "abstract_word_count": 196,
+      "intended_length_band": "medium",
+      "keywords": [
+        "leaching fraction",
+        "saline irrigation water",
+        "salt balance",
+        "drainage capacity",
+        "crop tolerance threshold"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-023",
+      "title": "Organic Matter Addition and Aggregate Stability in Sodic Soils",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-023_organic_matter_addition_and_aggregate_stability_in_sodic_soils.pdf",
+      "abstract_word_count": 187,
+      "intended_length_band": "medium",
+      "keywords": [
+        "organic matter",
+        "aggregate stability",
+        "sodic soil",
+        "gypsum",
+        "residue retention",
+        "soil structure"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-024",
+      "title": "Osmotic Adjustment and Ion Compartmentation in Salt-Stressed Crops",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-024_osmotic_adjustment_and_ion_compartmentation_in_salt_stressed_crops.pdf",
+      "abstract_word_count": 179,
+      "intended_length_band": "medium",
+      "keywords": [
+        "osmotic adjustment",
+        "ion compartmentation",
+        "sodium toxicity",
+        "compatible solutes",
+        "salt stress physiology"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-025",
+      "title": "Yield Gap Analysis on Salt-Affected Agricultural Land",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-025_yield_gap_analysis_on_salt_affected_agricultural_land.pdf",
+      "abstract_word_count": 194,
+      "intended_length_band": "medium",
+      "keywords": [
+        "yield gap",
+        "salt-affected land",
+        "agronomic management",
+        "reclamation targeting",
+        "crop productivity"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-026",
+      "title": "Coastal Groundwater Salinisation and Shifting Cropping Patterns",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-026_coastal_groundwater_salinisation_and_shifting_cropping_patterns.pdf",
+      "abstract_word_count": 257,
+      "intended_length_band": "long",
+      "keywords": [
+        "coastal salinisation",
+        "seawater intrusion",
+        "cropping pattern change",
+        "aquaculture transition",
+        "groundwater quality",
+        "adaptation pathways"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-027",
+      "title": "Subsurface Drainage Design for Waterlogged Saline Farmland",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-027_subsurface_drainage_design_for_waterlogged_saline_farmland.pdf",
+      "abstract_word_count": 257,
+      "intended_length_band": "long",
+      "keywords": [
+        "subsurface drainage",
+        "waterlogging",
+        "drain spacing",
+        "drainage water disposal",
+        "capillary rise",
+        "system maintenance"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-028",
+      "title": "Halophyte-Based Phytoremediation of Saline Agricultural Soils",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-028_halophyte_based_phytoremediation_of_saline_agricultural_soils.pdf",
+      "abstract_word_count": 241,
+      "intended_length_band": "long",
+      "keywords": [
+        "phytoremediation",
+        "halophytes",
+        "saline soil",
+        "salt removal",
+        "soil conditioning",
+        "ground cover"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-029",
+      "title": "Marker-Assisted Introgression of Salt-Tolerance Loci into Rice",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-029_marker_assisted_introgression_of_salt_tolerance_loci_into_rice.pdf",
+      "abstract_word_count": 233,
+      "intended_length_band": "long",
+      "keywords": [
+        "marker-assisted selection",
+        "introgression",
+        "salt tolerance loci",
+        "rice breeding",
+        "background selection",
+        "gene stacking"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-030",
+      "title": "Comparative Salinity Tolerance of Pulse and Oilseed Crops",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-030_comparative_salinity_tolerance_of_pulse_and_oilseed_crops.pdf",
+      "abstract_word_count": 226,
+      "intended_length_band": "long",
+      "keywords": [
+        "salinity tolerance",
+        "pulses",
+        "oilseeds",
+        "crop comparison",
+        "growth stage sensitivity",
+        "crop choice"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-031",
+      "title": "Integrated Management of Salt-Affected Irrigated Command Areas",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-031_integrated_management_of_salt_affected_irrigated_command_areas.pdf",
+      "abstract_word_count": 300,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "command area management",
+        "irrigation and drainage",
+        "groundwater rise",
+        "waterlogging",
+        "institutional coordination",
+        "system-scale monitoring"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-032",
+      "title": "Sodicity, Soil Structure and Infiltration in Irrigated Agriculture",
+      "topic": "soil_salinity",
+      "topic_label": "Soil Salinity & Agriculture",
+      "relative_path": "data/soil_salinity/AGRI-032_sodicity_soil_structure_and_infiltration_in_irrigated_agriculture.pdf",
+      "abstract_word_count": 294,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "sodicity",
+        "exchangeable sodium",
+        "clay dispersion",
+        "infiltration",
+        "surface crusting",
+        "hydraulic conductivity",
+        "soil diagnosis"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-033",
+      "title": "Root Depth and Architecture in Drought-Adapted Sorghum",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-033_root_depth_and_architecture_in_drought_adapted_sorghum.pdf",
+      "abstract_word_count": 174,
+      "intended_length_band": "short",
+      "keywords": [
+        "root architecture",
+        "rooting depth",
+        "sorghum",
+        "drought adaptation",
+        "water extraction",
+        "terminal drought"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-034",
+      "title": "Stomatal Conductance Responses to Progressive Soil Drying",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-034_stomatal_conductance_responses_to_progressive_soil_drying.pdf",
+      "abstract_word_count": 173,
+      "intended_length_band": "short",
+      "keywords": [
+        "stomatal conductance",
+        "soil drying",
+        "transpirable soil water",
+        "water deficit",
+        "assimilation trade-off"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-035",
+      "title": "Chlorophyll Fluorescence as a Drought Screening Tool",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-035_chlorophyll_fluorescence_as_a_drought_screening_tool.pdf",
+      "abstract_word_count": 164,
+      "intended_length_band": "short",
+      "keywords": [
+        "chlorophyll fluorescence",
+        "drought screening",
+        "photosystem II",
+        "phenotyping",
+        "canopy temperature"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-036",
+      "title": "Mulching Effects on Soil Water Retention in Rainfed Fields",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-036_mulching_effects_on_soil_water_retention_in_rainfed_fields.pdf",
+      "abstract_word_count": 169,
+      "intended_length_band": "short",
+      "keywords": [
+        "mulching",
+        "soil evaporation",
+        "rainfed agriculture",
+        "water retention",
+        "rainfall distribution"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-037",
+      "title": "Deficit Irrigation Strategies for Water-Limited Cereal Production",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-037_deficit_irrigation_strategies_for_water_limited_cereal_production.pdf",
+      "abstract_word_count": 206,
+      "intended_length_band": "medium",
+      "keywords": [
+        "deficit irrigation",
+        "regulated deficit",
+        "water productivity",
+        "irrigation scheduling",
+        "growth stage sensitivity",
+        "salt accumulation"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-038",
+      "title": "Sowing Date Adjustment as a Drought Avoidance Strategy",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-038_sowing_date_adjustment_as_a_drought_avoidance_strategy.pdf",
+      "abstract_word_count": 210,
+      "intended_length_band": "medium",
+      "keywords": [
+        "sowing date",
+        "drought avoidance",
+        "phenology",
+        "crop duration",
+        "cropping calendar",
+        "flowering window"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-039",
+      "title": "Seasonal Forecast Information and Rainfed Cropping Decisions",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-039_seasonal_forecast_information_and_rainfed_cropping_decisions.pdf",
+      "abstract_word_count": 206,
+      "intended_length_band": "medium",
+      "keywords": [
+        "seasonal forecast",
+        "rainfed cropping",
+        "decision value",
+        "risk bearing capacity",
+        "crop choice",
+        "climate information"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-040",
+      "title": "Water Productivity Comparison across Rainfed Cereal Systems",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-040_water_productivity_comparison_across_rainfed_cereal_systems.pdf",
+      "abstract_word_count": 192,
+      "intended_length_band": "medium",
+      "keywords": [
+        "water productivity",
+        "rainfed cereals",
+        "transpiration efficiency",
+        "water capture",
+        "runoff",
+        "metric definition"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-041",
+      "title": "Osmotic Adjustment Capacity in Drought-Tolerant Chickpea Lines",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-041_osmotic_adjustment_capacity_in_drought_tolerant_chickpea_lines.pdf",
+      "abstract_word_count": 198,
+      "intended_length_band": "medium",
+      "keywords": [
+        "osmotic adjustment",
+        "chickpea",
+        "terminal drought",
+        "solute accumulation",
+        "trait complex",
+        "rooting depth"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-042",
+      "title": "Transpiration Efficiency and Its Measurement in Field Crops",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-042_transpiration_efficiency_and_its_measurement_in_field_crops.pdf",
+      "abstract_word_count": 199,
+      "intended_length_band": "medium",
+      "keywords": [
+        "transpiration efficiency",
+        "water use efficiency",
+        "stomatal diffusion",
+        "carbon isotope discrimination",
+        "measurement difficulty"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-043",
+      "title": "Managed Stress Environments for Drought Phenotyping of Maize",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-043_managed_stress_environments_for_drought_phenotyping_of_maize.pdf",
+      "abstract_word_count": 246,
+      "intended_length_band": "long",
+      "keywords": [
+        "managed stress environment",
+        "drought phenotyping",
+        "maize",
+        "trial design",
+        "flowering sensitivity",
+        "repeatability",
+        "well-watered control"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-044",
+      "title": "Conservation Tillage and Soil Water Storage in Semi-Arid Systems",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-044_conservation_tillage_and_soil_water_storage_in_semi_arid_systems.pdf",
+      "abstract_word_count": 249,
+      "intended_length_band": "long",
+      "keywords": [
+        "conservation tillage",
+        "residue retention",
+        "soil water storage",
+        "infiltration",
+        "fallow evaporation",
+        "semi-arid",
+        "competing residue use"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-045",
+      "title": "Drought Risk, Crop Insurance and Farmer Adaptation Choices",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-045_drought_risk_crop_insurance_and_farmer_adaptation_choices.pdf",
+      "abstract_word_count": 260,
+      "intended_length_band": "long",
+      "keywords": [
+        "drought risk",
+        "crop insurance",
+        "adaptation choice",
+        "risk bearing capacity",
+        "variance reduction",
+        "technology adoption",
+        "basis risk"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-046",
+      "title": "Multi-Environment Trial Design for Drought-Tolerance Selection",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-046_multi_environment_trial_design_for_drought_tolerance_selection.pdf",
+      "abstract_word_count": 254,
+      "intended_length_band": "long",
+      "keywords": [
+        "multi-environment trials",
+        "genotype by environment interaction",
+        "trial design",
+        "environment characterisation",
+        "yield stability",
+        "variety selection"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-047",
+      "title": "Abscisic Acid Signalling and Stomatal Regulation under Water Deficit",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-047_abscisic_acid_signalling_and_stomatal_regulation_under_water_deficit.pdf",
+      "abstract_word_count": 251,
+      "intended_length_band": "long",
+      "keywords": [
+        "abscisic acid",
+        "stomatal regulation",
+        "root to shoot signalling",
+        "guard cells",
+        "stress acclimation",
+        "water deficit"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-048",
+      "title": "Terminal Drought and the Timing of Yield Loss in Wheat",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-048_terminal_drought_and_the_timing_of_yield_loss_in_wheat.pdf",
+      "abstract_word_count": 293,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "terminal drought",
+        "wheat",
+        "grain number",
+        "grain weight",
+        "stem reserves",
+        "remobilisation",
+        "supplementary irrigation",
+        "drought timing"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-049",
+      "title": "Integrated Drought Management for Smallholder Rainfed Systems",
+      "topic": "drought_resistance",
+      "topic_label": "Drought-Resistant Crops",
+      "relative_path": "data/drought_resistance/AGRI-049_integrated_drought_management_for_smallholder_rainfed_systems.pdf",
+      "abstract_word_count": 300,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "integrated drought management",
+        "rainfed smallholder systems",
+        "water harvesting",
+        "soil water storage",
+        "limiting factor diagnosis",
+        "nutrient water interaction",
+        "programme design"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-050",
+      "title": "Emitter Uniformity and Its Effect on Drip System Performance",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-050_emitter_uniformity_and_its_effect_on_drip_system_performance.pdf",
+      "abstract_word_count": 168,
+      "intended_length_band": "short",
+      "keywords": [
+        "drip irrigation",
+        "emitter uniformity",
+        "discharge variation",
+        "clogging",
+        "pressure regulation",
+        "system maintenance"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-051",
+      "title": "Soil Moisture Threshold Scheduling for Vegetable Crops",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-051_soil_moisture_threshold_scheduling_for_vegetable_crops.pdf",
+      "abstract_word_count": 171,
+      "intended_length_band": "short",
+      "keywords": [
+        "irrigation scheduling",
+        "soil moisture threshold",
+        "sensor placement",
+        "allowable depletion",
+        "vegetable crops"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-052",
+      "title": "Tube Well Density and Aquifer Drawdown in Intensive Farming",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-052_tube_well_density_and_aquifer_drawdown_in_intensive_farming.pdf",
+      "abstract_word_count": 164,
+      "intended_length_band": "short",
+      "keywords": [
+        "groundwater depletion",
+        "tube well density",
+        "aquifer drawdown",
+        "pumping cost",
+        "common pool resource",
+        "well failure"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-053",
+      "title": "Fertigation Scheduling and Nitrogen Leaching Risk",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-053_fertigation_scheduling_and_nitrogen_leaching_risk.pdf",
+      "abstract_word_count": 165,
+      "intended_length_band": "short",
+      "keywords": [
+        "fertigation",
+        "nitrogen leaching",
+        "nitrate movement",
+        "deep percolation",
+        "nutrient scheduling",
+        "root zone"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-054",
+      "title": "Sprinkler versus Surface Irrigation for Field Crop Water Efficiency",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-054_sprinkler_versus_surface_irrigation_for_field_crop_water_efficiency.pdf",
+      "abstract_word_count": 203,
+      "intended_length_band": "medium",
+      "keywords": [
+        "sprinkler irrigation",
+        "surface irrigation",
+        "deep percolation",
+        "wind drift",
+        "application efficiency",
+        "energy substitution"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-055",
+      "title": "Evapotranspiration-Based Irrigation Control Using Weather Data",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-055_evapotranspiration_based_irrigation_control_using_weather_data.pdf",
+      "abstract_word_count": 208,
+      "intended_length_band": "medium",
+      "keywords": [
+        "evapotranspiration",
+        "crop coefficient",
+        "weather based scheduling",
+        "water balance",
+        "effective rainfall",
+        "irrigation control"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-056",
+      "title": "Participatory Groundwater Monitoring in Shared Aquifers",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-056_participatory_groundwater_monitoring_in_shared_aquifers.pdf",
+      "abstract_word_count": 203,
+      "intended_length_band": "medium",
+      "keywords": [
+        "participatory monitoring",
+        "shared aquifer",
+        "collective action",
+        "groundwater governance",
+        "water level measurement",
+        "hydrological boundary"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-057",
+      "title": "Treated Wastewater Reuse in Peri-Urban Agriculture",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-057_treated_wastewater_reuse_in_peri_urban_agriculture.pdf",
+      "abstract_word_count": 192,
+      "intended_length_band": "medium",
+      "keywords": [
+        "wastewater reuse",
+        "peri-urban agriculture",
+        "treatment level",
+        "nutrient value",
+        "trace element accumulation",
+        "crop restriction"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-058",
+      "title": "Subsurface Drip Irrigation Performance and Root Intrusion",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-058_subsurface_drip_irrigation_performance_and_root_intrusion.pdf",
+      "abstract_word_count": 192,
+      "intended_length_band": "medium",
+      "keywords": [
+        "subsurface drip irrigation",
+        "root intrusion",
+        "emitter clogging",
+        "surface evaporation",
+        "flow monitoring",
+        "system diagnosis"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-059",
+      "title": "Low-Cost Automation for Smallholder Irrigation Systems",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-059_low_cost_automation_for_smallholder_irrigation_systems.pdf",
+      "abstract_word_count": 207,
+      "intended_length_band": "medium",
+      "keywords": [
+        "irrigation automation",
+        "smallholder systems",
+        "low cost technology",
+        "failure behaviour",
+        "robustness",
+        "manual fallback"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-060",
+      "title": "Conjunctive Use of Canal Water and Groundwater",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-060_conjunctive_use_of_canal_water_and_groundwater.pdf",
+      "abstract_word_count": 264,
+      "intended_length_band": "long",
+      "keywords": [
+        "conjunctive use",
+        "canal irrigation",
+        "groundwater",
+        "canal seepage recharge",
+        "water quality",
+        "system planning",
+        "supply reliability"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-061",
+      "title": "Equity of Water Distribution between Head and Tail Reaches",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-061_equity_of_water_distribution_between_head_and_tail_reaches.pdf",
+      "abstract_word_count": 263,
+      "intended_length_band": "long",
+      "keywords": [
+        "canal irrigation",
+        "head tail equity",
+        "water distribution",
+        "rotational delivery",
+        "water user association",
+        "supply reliability"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-062",
+      "title": "Sensor Reliability and Fallback Behaviour in Automated Irrigation",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-062_sensor_reliability_and_fallback_behaviour_in_automated_irrigation.pdf",
+      "abstract_word_count": 261,
+      "intended_length_band": "long",
+      "keywords": [
+        "sensor reliability",
+        "sensor drift",
+        "fallback behaviour",
+        "automated irrigation",
+        "redundancy",
+        "bounds checking",
+        "control logic"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-063",
+      "title": "Energy Subsidies, Pumping Costs and Groundwater Extraction",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-063_energy_subsidies_pumping_costs_and_groundwater_extraction.pdf",
+      "abstract_word_count": 264,
+      "intended_length_band": "long",
+      "keywords": [
+        "energy subsidy",
+        "flat rate tariff",
+        "pumping cost",
+        "groundwater extraction",
+        "volumetric pricing",
+        "supply rationing",
+        "distributional effect"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-064",
+      "title": "Irrigation Water Quality Classification and Crop Suitability",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-064_irrigation_water_quality_classification_and_crop_suitability.pdf",
+      "abstract_word_count": 264,
+      "intended_length_band": "long",
+      "keywords": [
+        "irrigation water quality",
+        "electrical conductivity",
+        "sodium hazard",
+        "boron toxicity",
+        "crop suitability",
+        "leaching",
+        "soil texture"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-065",
+      "title": "Micro-Irrigation Adoption: Economics, Subsidy and Persistence",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-065_micro_irrigation_adoption_economics_subsidy_and_persistence.pdf",
+      "abstract_word_count": 298,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "micro-irrigation adoption",
+        "capital subsidy",
+        "system persistence",
+        "private and social returns",
+        "maintenance access",
+        "water quality",
+        "programme evaluation"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-066",
+      "title": "Basin-Scale Water Accounting and the Limits of Field Efficiency",
+      "topic": "irrigation",
+      "topic_label": "Sustainable Irrigation",
+      "relative_path": "data/irrigation/AGRI-066_basin_scale_water_accounting_and_the_limits_of_field_efficiency.pdf",
+      "abstract_word_count": 299,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "basin water accounting",
+        "consumptive use",
+        "field efficiency",
+        "return flow",
+        "irrigation expansion",
+        "water saving appraisal",
+        "percolation"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-067",
+      "title": "Split Nitrogen Application and Uptake Efficiency in Maize",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-067_split_nitrogen_application_and_uptake_efficiency_in_maize.pdf",
+      "abstract_word_count": 170,
+      "intended_length_band": "short",
+      "keywords": [
+        "split application",
+        "nitrogen uptake efficiency",
+        "maize",
+        "leaching loss",
+        "topdressing",
+        "nutrient timing"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-068",
+      "title": "Benchmarking Farm Yields against Experimental Station Yields",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-068_benchmarking_farm_yields_against_experimental_station_yields.pdf",
+      "abstract_word_count": 165,
+      "intended_length_band": "short",
+      "keywords": [
+        "yield benchmarking",
+        "experimental station yield",
+        "farm yield",
+        "yield gap",
+        "plot scale",
+        "operation timeliness"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-069",
+      "title": "Night Temperature Rise and Grain Filling Duration",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-069_night_temperature_rise_and_grain_filling_duration.pdf",
+      "abstract_word_count": 163,
+      "intended_length_band": "short",
+      "keywords": [
+        "night temperature",
+        "grain filling duration",
+        "maintenance respiration",
+        "cereal yield",
+        "warming",
+        "development rate"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-070",
+      "title": "Crop Rotation Effects on Soil-Borne Constraint Build-Up",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-070_crop_rotation_effects_on_soil_borne_constraint_build_up.pdf",
+      "abstract_word_count": 155,
+      "intended_length_band": "short",
+      "keywords": [
+        "crop rotation",
+        "soil-borne pathogens",
+        "nematodes",
+        "weed adaptation",
+        "compaction",
+        "yield decline"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-071",
+      "title": "Balanced Fertilisation and the Diminishing Return to Nitrogen",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-071_balanced_fertilisation_and_the_diminishing_return_to_nitrogen.pdf",
+      "abstract_word_count": 211,
+      "intended_length_band": "medium",
+      "keywords": [
+        "balanced fertilisation",
+        "limiting nutrient",
+        "nitrogen response",
+        "economic optimum rate",
+        "nutrient depletion",
+        "soil testing"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-072",
+      "title": "Decomposing the Yield Gap into Management and Resource Components",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-072_decomposing_the_yield_gap_into_management_and_resource_components.pdf",
+      "abstract_word_count": 213,
+      "intended_length_band": "medium",
+      "keywords": [
+        "yield gap decomposition",
+        "potential yield",
+        "water-limited potential",
+        "attainable yield",
+        "management gap",
+        "extension targeting"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-073",
+      "title": "Elevated Carbon Dioxide and Grain Protein Concentration",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-073_elevated_carbon_dioxide_and_grain_protein_concentration.pdf",
+      "abstract_word_count": 196,
+      "intended_length_band": "medium",
+      "keywords": [
+        "elevated carbon dioxide",
+        "grain protein",
+        "nutrient dilution",
+        "photosynthetic pathway",
+        "nitrogen management",
+        "crop quality"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-074",
+      "title": "Intercropping Cereal and Legume Systems for Land Productivity",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-074_intercropping_cereal_and_legume_systems_for_land_productivity.pdf",
+      "abstract_word_count": 206,
+      "intended_length_band": "medium",
+      "keywords": [
+        "intercropping",
+        "land equivalent ratio",
+        "cereal legume systems",
+        "resource complementarity",
+        "nitrogen fixation",
+        "mechanisation constraint"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-075",
+      "title": "Micronutrient Deficiency Diagnosis in Intensive Cropping Systems",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-075_micronutrient_deficiency_diagnosis_in_intensive_cropping_systems.pdf",
+      "abstract_word_count": 202,
+      "intended_length_band": "medium",
+      "keywords": [
+        "micronutrient deficiency",
+        "zinc",
+        "sub-clinical deficiency",
+        "soil analysis",
+        "tissue analysis",
+        "nutrient availability",
+        "foliar application"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-076",
+      "title": "Variability in Farmer Yields within a Single Agro-Ecology",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-076_variability_in_farmer_yields_within_a_single_agro_ecology.pdf",
+      "abstract_word_count": 223,
+      "intended_length_band": "medium",
+      "keywords": [
+        "yield variability",
+        "operation timeliness",
+        "input access",
+        "within-locality variation",
+        "sowing date",
+        "distance from homestead"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-077",
+      "title": "Heat Stress at Flowering and Spikelet Fertility",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-077_heat_stress_at_flowering_and_spikelet_fertility.pdf",
+      "abstract_word_count": 217,
+      "intended_length_band": "medium",
+      "keywords": [
+        "heat stress",
+        "spikelet fertility",
+        "pollen viability",
+        "flowering window",
+        "threshold response",
+        "escape mechanism"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-078",
+      "title": "Cropping Intensity, Residue Balance and Long-Term Soil Fertility",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-078_cropping_intensity_residue_balance_and_long_term_soil_fertility.pdf",
+      "abstract_word_count": 261,
+      "intended_length_band": "long",
+      "keywords": [
+        "cropping intensity",
+        "residue balance",
+        "soil organic matter",
+        "nutrient removal",
+        "micronutrient depletion",
+        "fertiliser efficiency",
+        "long-term fertility"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-079",
+      "title": "Phosphorus Fixation, Soil pH and Fertiliser Placement",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-079_phosphorus_fixation_soil_ph_and_fertiliser_placement.pdf",
+      "abstract_word_count": 260,
+      "intended_length_band": "long",
+      "keywords": [
+        "phosphorus fixation",
+        "soil pH",
+        "fertiliser placement",
+        "banding",
+        "residual phosphorus",
+        "liming",
+        "root interception"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-080",
+      "title": "Rainfall Variability and the Stability of Cereal Production",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-080_rainfall_variability_and_the_stability_of_cereal_production.pdf",
+      "abstract_word_count": 263,
+      "intended_length_band": "long",
+      "keywords": [
+        "rainfall variability",
+        "onset date",
+        "within-season distribution",
+        "cessation date",
+        "yield stability",
+        "dry spell",
+        "varietal duration"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-081",
+      "title": "Attributing Yield Loss between Pests, Nutrients and Water",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-081_attributing_yield_loss_between_pests_nutrients_and_water.pdf",
+      "abstract_word_count": 261,
+      "intended_length_band": "long",
+      "keywords": [
+        "yield loss attribution",
+        "pest damage",
+        "nutrient limitation",
+        "water deficit",
+        "diagnostic strips",
+        "yield component analysis",
+        "interacting causes"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-082",
+      "title": "Soil Organic Carbon and Yield Response to Fertiliser",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-082_soil_organic_carbon_and_yield_response_to_fertiliser.pdf",
+      "abstract_word_count": 259,
+      "intended_length_band": "long",
+      "keywords": [
+        "soil organic carbon",
+        "fertiliser response",
+        "water holding capacity",
+        "cation exchange capacity",
+        "nutrient use efficiency",
+        "recommendation systems"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-083",
+      "title": "Determinants of Agricultural Productivity in Smallholder Systems",
+      "topic": "crop_productivity",
+      "topic_label": "Crop Productivity",
+      "relative_path": "data/crop_productivity/AGRI-083_determinants_of_agricultural_productivity_in_smallholder_systems.pdf",
+      "abstract_word_count": 299,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "agricultural productivity",
+        "smallholder systems",
+        "biophysical determinants",
+        "binding constraint",
+        "land tenure",
+        "market access",
+        "credit",
+        "diagnosis before prescription"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-084",
+      "title": "Antixenosis and Antibiosis as Resistance Mechanisms in Rice",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-084_antixenosis_and_antibiosis_as_resistance_mechanisms_in_rice.pdf",
+      "abstract_word_count": 162,
+      "intended_length_band": "short",
+      "keywords": [
+        "antixenosis",
+        "antibiosis",
+        "host plant resistance",
+        "rice",
+        "oviposition",
+        "trial validity",
+        "selection pressure"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-085",
+      "title": "Economic Injury Levels and Spray Decision Thresholds",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-085_economic_injury_levels_and_spray_decision_thresholds.pdf",
+      "abstract_word_count": 165,
+      "intended_length_band": "short",
+      "keywords": [
+        "economic injury level",
+        "action threshold",
+        "spray decision",
+        "damage function",
+        "output price",
+        "integrated pest management"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-086",
+      "title": "Trichogramma Releases for Stem Borer Suppression",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-086_trichogramma_releases_for_stem_borer_suppression.pdf",
+      "abstract_word_count": 169,
+      "intended_length_band": "short",
+      "keywords": [
+        "Trichogramma",
+        "egg parasitoid",
+        "stem borer",
+        "inundative release",
+        "release timing",
+        "pest monitoring"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-087",
+      "title": "Insecticide Resistance Monitoring in Field Populations",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-087_insecticide_resistance_monitoring_in_field_populations.pdf",
+      "abstract_word_count": 158,
+      "intended_length_band": "short",
+      "keywords": [
+        "insecticide resistance",
+        "resistance monitoring",
+        "bioassay",
+        "selection pressure",
+        "product rotation",
+        "control failure"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-088",
+      "title": "Marker-Assisted Pyramiding of Bacterial Blight Resistance Genes",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-088_marker_assisted_pyramiding_of_bacterial_blight_resistance_genes.pdf",
+      "abstract_word_count": 201,
+      "intended_length_band": "medium",
+      "keywords": [
+        "gene pyramiding",
+        "bacterial blight",
+        "marker-assisted selection",
+        "resistance durability",
+        "pathogen adaptation",
+        "deployment strategy"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-089",
+      "title": "Scouting Protocols and Sampling Error in Pest Assessment",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-089_scouting_protocols_and_sampling_error_in_pest_assessment.pdf",
+      "abstract_word_count": 220,
+      "intended_length_band": "medium",
+      "keywords": [
+        "pest scouting",
+        "sampling error",
+        "aggregated distribution",
+        "sequential sampling",
+        "sample size",
+        "field margin bias"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-090",
+      "title": "Conservation of Natural Enemies through Habitat Management",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-090_conservation_of_natural_enemies_through_habitat_management.pdf",
+      "abstract_word_count": 209,
+      "intended_length_band": "medium",
+      "keywords": [
+        "natural enemy conservation",
+        "habitat management",
+        "flowering strips",
+        "overwintering refuge",
+        "broad-spectrum insecticide",
+        "biological control"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-091",
+      "title": "Durability of Single-Gene Resistance under Pest Pressure",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-091_durability_of_single_gene_resistance_under_pest_pressure.pdf",
+      "abstract_word_count": 225,
+      "intended_length_band": "medium",
+      "keywords": [
+        "resistance durability",
+        "single gene resistance",
+        "pest biotype",
+        "selection pressure",
+        "fitness cost",
+        "deployment pattern"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-092",
+      "title": "Light Trap Networks for Pest Outbreak Early Warning",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-092_light_trap_networks_for_pest_outbreak_early_warning.pdf",
+      "abstract_word_count": 220,
+      "intended_length_band": "medium",
+      "keywords": [
+        "light trap",
+        "early warning",
+        "pest surveillance",
+        "adult flight activity",
+        "network design",
+        "species identification"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-093",
+      "title": "Breeding for Multiple Pest Resistance and Trait Trade-Offs",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-093_breeding_for_multiple_pest_resistance_and_trait_trade_offs.pdf",
+      "abstract_word_count": 261,
+      "intended_length_band": "long",
+      "keywords": [
+        "multiple pest resistance",
+        "trait trade-off",
+        "screening logistics",
+        "constitutive defence",
+        "inducible defence",
+        "target prioritisation",
+        "linkage"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-094",
+      "title": "Integrated Pest Management Adoption and the Knowledge Barrier",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-094_integrated_pest_management_adoption_and_the_knowledge_barrier.pdf",
+      "abstract_word_count": 264,
+      "intended_length_band": "long",
+      "keywords": [
+        "integrated pest management",
+        "adoption barrier",
+        "information cost",
+        "partial adoption",
+        "scouting burden",
+        "advisory access",
+        "risk asymmetry"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-095",
+      "title": "Entomopathogenic Fungi as Biological Control Agents",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-095_entomopathogenic_fungi_as_biological_control_agents.pdf",
+      "abstract_word_count": 261,
+      "intended_length_band": "long",
+      "keywords": [
+        "entomopathogenic fungi",
+        "biological control",
+        "cuticle penetration",
+        "humidity requirement",
+        "ultraviolet degradation",
+        "formulation",
+        "speed of kill"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-096",
+      "title": "Refuge Strategies for Delaying Pest Adaptation to Resistant Varieties",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-096_refuge_strategies_for_delaying_pest_adaptation_to_resistant_varieties.pdf",
+      "abstract_word_count": 262,
+      "intended_length_band": "long",
+      "keywords": [
+        "refuge strategy",
+        "pest adaptation",
+        "resistance management",
+        "dilution of resistance alleles",
+        "mating dispersal",
+        "collective action",
+        "area-wide coordination"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-097",
+      "title": "Pest Surveillance Data Quality and Forecast Reliability",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-097_pest_surveillance_data_quality_and_forecast_reliability.pdf",
+      "abstract_word_count": 258,
+      "intended_length_band": "long",
+      "keywords": [
+        "pest surveillance",
+        "data quality",
+        "observer variation",
+        "reporting bias",
+        "forecast reliability",
+        "zero records",
+        "reference sites"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-098",
+      "title": "Host-Plant Resistance as the Foundation of Pest Management",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-098_host_plant_resistance_as_the_foundation_of_pest_management.pdf",
+      "abstract_word_count": 283,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "host plant resistance",
+        "pest management foundation",
+        "scale neutrality",
+        "partial resistance",
+        "resistance erosion",
+        "variety replacement",
+        "monitoring"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-099",
+      "title": "Pesticide Externalities, Natural Enemy Loss and Pest Resurgence",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-099_pesticide_externalities_natural_enemy_loss_and_pest_resurgence.pdf",
+      "abstract_word_count": 290,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "pest resurgence",
+        "secondary pest outbreak",
+        "natural enemy loss",
+        "broad-spectrum insecticide",
+        "pesticide treadmill",
+        "selectivity",
+        "ecological externality"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    },
+    {
+      "doc_id": "AGRI-100",
+      "title": "Integrated Pest Management in Intensive Cropping Systems",
+      "topic": "pest_resistance",
+      "topic_label": "Pest-Resistant Varieties",
+      "relative_path": "data/pest_resistance/AGRI-100_integrated_pest_management_in_intensive_cropping_systems.pdf",
+      "abstract_word_count": 297,
+      "intended_length_band": "very_long",
+      "keywords": [
+        "integrated pest management",
+        "intensive cropping",
+        "continuous host availability",
+        "nitrogen and pest pressure",
+        "varietal uniformity",
+        "area-wide coordination",
+        "host-free interval"
+      ],
+      "has_full_sections": false,
+      "evaluation_corpus": true,
+      "synthetic": true
+    }
+  ]
+}

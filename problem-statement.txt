@@ -1,0 +1,90 @@
+127 — Indus Agricultural Research Abstracts Database
+
+Institution: ITM Skills University
+School: School of Future Tech
+Course: LLMs, RAG & Agentic AI
+Programme: B.Tech CSE 2024–28
+
+Asymmetric Search: Query and Passage Prefixes, Short Queries and Length Bias in Embedding Retrieval (CO2)
+
+Industry: Agricultural Research and Information Services
+
+⸻
+
+Problem Statement
+
+The Indus Agricultural Research Abstracts Database holds 280,000 research abstracts of 150 to 300 words. Researchers type short queries of three to six words, such as “salt tolerant rice varieties”. The engineer chose an embedding model that, according to its model card, expects the prefixes "query: " on questions and "passage: " on documents, but did not add them. Retrieval is also biased towards long abstracts. You must diagnose the problems and correct the setup.
+
+Table 147.1 – Experiments on 300 queries
+
+Setup	Recall@10	nDCG@10
+A No prefixes (as built)	0.61	0.48
+B "passage: " on documents and "query: " on queries (as the model card says)	0.72	0.58
+C "passage: " on both documents and queries	0.64	0.50
+D Setup B with the paper title added before the abstract	0.75	0.61
+
+Table 147.2 – Length analysis
+
+Item	Value
+Average length of all abstracts	205 words
+Average length of relevant abstracts	201 words
+Average length of abstracts in Setup A’s top 10	268 words
+Share of relevant short abstracts (under 150 words) found in the top 10: Setup A / Setup B	38% / 61%
+Average tokens per abstract with title	300
+Hosted embedding price	Rs. 2 per million tokens
+
+⸻
+
+Tasks
+
+Task 147.1 – Symmetric and asymmetric search
+
+(a) Explain the difference between symmetric search (similar texts) and asymmetric search (short question, long passage).
+
+(b) Explain why some embedding models are trained with different prefixes for queries and passages, and what happens when the prefixes are missing or wrong.
+
+Task 147.2 – Measuring the fix
+
+(a) Compute the relative improvement of B, C and D over A on both metrics.
+
+(b) Does Setup B require re-embedding the whole corpus? Compute the cost.
+
+(c) Why does nDCG improve relatively more than recall?
+
+Task 147.3 – Length bias
+
+(a) Using Table 147.2, show that Setup A favours long abstracts.
+
+(b) Explain why a long passage can score higher similarity with a short query even when it is less relevant.
+
+(c) Propose two ways to reduce length bias.
+
+Task 147.4 – Adopting an embedding model
+
+Write a checklist for adopting any embedding model: required prefixes or instructions, maximum input length and truncation, whether vectors must be normalised, the similarity measure the model was trained with, and a domain test before going live.
+
+⸻
+
+Objectives
+
+1. Explain asymmetric retrieval and the role of query and passage prefixes.
+2. Diagnose length bias in embedding retrieval.
+3. Apply a disciplined checklist when adopting embedding models.
+
+Outcomes
+
+* Students read model cards before using embedding models.
+* Students can measure and explain the effect of configuration mistakes.
+* Students can detect and reduce length bias.
+
+Deliverables
+
+* Comparison of Setups A–D with re-embedding cost.
+* Length-bias analysis with proposed fixes.
+* Embedding-model adoption checklist.
+
+⸻
+
+Footer (Page 1): B.Tech CSE 2024–28 | LLMs, RAG & Agentic AI | Problem Statement
+
+Footer (Page 2): B.Tech CSE 2024–28 | LLMs, RAG & Agentic AI | Problem Statement

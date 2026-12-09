@@ -1,0 +1,1454 @@
+{
+  "provenance": "LOCAL_DEMO",
+  "authored_by": "AgriSearch Intelligence project (hand-authored)",
+  "description": "Hand-authored graded relevance judgements for the 100-document synthetic demonstration corpus. These are NOT the 300 benchmark queries of Problem Statement 127 and do not reproduce its results. They exist so that local Recall@K and nDCG@K can be computed against known labels.",
+  "independence_note": "Labels were assigned from each document's title, abstract and keywords without running retrieval. No retrieval configuration influenced any grade.",
+  "grade_scale": {
+    "3": "highly relevant - squarely about the query",
+    "2": "relevant - substantively addresses the query",
+    "1": "partially relevant - touches the query or gives related context",
+    "0": "not relevant"
+  },
+  "recall_min_grade": 2,
+  "ndcg_gain": "graded relevance 0-3 used directly as gain",
+  "unlabelled_documents_are": 0,
+  "query_word_range": [
+    3,
+    6
+  ],
+  "local_short_abstract_max_words": 175,
+  "short_abstract_definition": "Local statistic: abstracts of at most 175 words (the top of the short band). The benchmark's own short-abstract figures use its <150-word definition and are reported separately and unchanged.",
+  "n_queries": 30,
+  "corpus_statistics": {
+    "n_documents": 100,
+    "mean_abstract_words_all": 220.1,
+    "mean_abstract_words_relevant_pair_weighted": 225.7,
+    "mean_abstract_words_highly_relevant_pair_weighted": 218.8,
+    "relevant_length_basis": "pair-weighted over (query, document) pairs at grade >= 2",
+    "n_local_short_abstracts": 25,
+    "n_documents_ever_relevant": 99,
+    "n_query_document_relevant_pairs": 205,
+    "n_relevant_per_query_min": 4,
+    "n_relevant_per_query_max": 13,
+    "n_relevant_per_query_mean": 6.8,
+    "n_broad_queries": 8,
+    "n_narrow_queries": 22
+  },
+  "queries": [
+    {
+      "query": "salt tolerant rice varieties",
+      "topic": "soil_salinity",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-002": 3,
+        "AGRI-029": 3,
+        "AGRI-017": 2,
+        "AGRI-021": 2,
+        "AGRI-030": 2,
+        "AGRI-001": 1,
+        "AGRI-024": 1,
+        "AGRI-013": 1,
+        "AGRI-018": 0,
+        "AGRI-061": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-002",
+        "AGRI-029"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-002",
+        "AGRI-017",
+        "AGRI-021",
+        "AGRI-029",
+        "AGRI-030"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-001",
+        "AGRI-013",
+        "AGRI-024"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018",
+        "AGRI-061"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-017"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "soil salinity measurement and mapping",
+      "topic": "soil_salinity",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-016": 3,
+        "AGRI-020": 3,
+        "AGRI-032": 2,
+        "AGRI-003": 2,
+        "AGRI-064": 2,
+        "AGRI-001": 1,
+        "AGRI-026": 1,
+        "AGRI-031": 1,
+        "AGRI-086": 0,
+        "AGRI-074": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-016",
+        "AGRI-020"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-003",
+        "AGRI-016",
+        "AGRI-020",
+        "AGRI-032",
+        "AGRI-064"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-001",
+        "AGRI-026",
+        "AGRI-031"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-074",
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-016"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "sodic soil reclamation gypsum",
+      "topic": "soil_salinity",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-018": 3,
+        "AGRI-032": 3,
+        "AGRI-023": 2,
+        "AGRI-003": 2,
+        "AGRI-028": 2,
+        "AGRI-027": 1,
+        "AGRI-031": 1,
+        "AGRI-020": 1,
+        "AGRI-035": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-018",
+        "AGRI-032"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-003",
+        "AGRI-018",
+        "AGRI-023",
+        "AGRI-028",
+        "AGRI-032"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-020",
+        "AGRI-027",
+        "AGRI-031"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-035"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-018"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "salinity effects on crop yield",
+      "topic": "soil_salinity",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-001": 3,
+        "AGRI-025": 3,
+        "AGRI-019": 2,
+        "AGRI-030": 2,
+        "AGRI-024": 2,
+        "AGRI-002": 2,
+        "AGRI-003": 2,
+        "AGRI-022": 2,
+        "AGRI-026": 2,
+        "AGRI-028": 2,
+        "AGRI-032": 2,
+        "AGRI-021": 2,
+        "AGRI-016": 1,
+        "AGRI-020": 1,
+        "AGRI-027": 1,
+        "AGRI-031": 1,
+        "AGRI-017": 1,
+        "AGRI-029": 1,
+        "AGRI-064": 1,
+        "AGRI-086": 0,
+        "AGRI-092": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-001",
+        "AGRI-025"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-001",
+        "AGRI-002",
+        "AGRI-003",
+        "AGRI-019",
+        "AGRI-021",
+        "AGRI-022",
+        "AGRI-024",
+        "AGRI-025",
+        "AGRI-026",
+        "AGRI-028",
+        "AGRI-030",
+        "AGRI-032"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-016",
+        "AGRI-017",
+        "AGRI-020",
+        "AGRI-027",
+        "AGRI-029",
+        "AGRI-031",
+        "AGRI-064"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086",
+        "AGRI-092"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-001",
+        "AGRI-019"
+      ],
+      "n_labelled": 21,
+      "n_relevant": 12,
+      "breadth": "broad"
+    },
+    {
+      "query": "drainage of waterlogged saline land",
+      "topic": "soil_salinity",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-027": 3,
+        "AGRI-031": 2,
+        "AGRI-003": 2,
+        "AGRI-022": 2,
+        "AGRI-032": 2,
+        "AGRI-018": 1,
+        "AGRI-026": 1,
+        "AGRI-061": 1,
+        "AGRI-060": 1,
+        "AGRI-035": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-027"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-003",
+        "AGRI-022",
+        "AGRI-027",
+        "AGRI-031",
+        "AGRI-032"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-018",
+        "AGRI-026",
+        "AGRI-060",
+        "AGRI-061"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-035"
+      ],
+      "short_relevant_doc_ids": [],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "drought resistant wheat breeding",
+      "topic": "drought_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-004": 3,
+        "AGRI-048": 3,
+        "AGRI-046": 2,
+        "AGRI-043": 2,
+        "AGRI-035": 2,
+        "AGRI-033": 1,
+        "AGRI-041": 1,
+        "AGRI-038": 1,
+        "AGRI-019": 1,
+        "AGRI-057": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-048"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-035",
+        "AGRI-043",
+        "AGRI-046",
+        "AGRI-048"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-019",
+        "AGRI-033",
+        "AGRI-038",
+        "AGRI-041"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-057"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-035"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "stomatal response to water deficit",
+      "topic": "drought_resistance",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-034": 3,
+        "AGRI-047": 3,
+        "AGRI-042": 2,
+        "AGRI-005": 2,
+        "AGRI-024": 2,
+        "AGRI-041": 1,
+        "AGRI-033": 1,
+        "AGRI-035": 1,
+        "AGRI-061": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-034",
+        "AGRI-047"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-024",
+        "AGRI-034",
+        "AGRI-042",
+        "AGRI-047"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-033",
+        "AGRI-035",
+        "AGRI-041"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-061"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-034"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "drought phenotyping and screening methods",
+      "topic": "drought_resistance",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-043": 3,
+        "AGRI-035": 3,
+        "AGRI-046": 2,
+        "AGRI-042": 2,
+        "AGRI-041": 2,
+        "AGRI-034": 1,
+        "AGRI-004": 1,
+        "AGRI-017": 1,
+        "AGRI-052": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-035",
+        "AGRI-043"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-035",
+        "AGRI-041",
+        "AGRI-042",
+        "AGRI-043",
+        "AGRI-046"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-017",
+        "AGRI-034"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-052"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-035"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "water stress and crop productivity",
+      "topic": "drought_resistance",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-005": 3,
+        "AGRI-040": 3,
+        "AGRI-034": 2,
+        "AGRI-037": 2,
+        "AGRI-036": 2,
+        "AGRI-044": 2,
+        "AGRI-048": 2,
+        "AGRI-033": 2,
+        "AGRI-042": 2,
+        "AGRI-047": 2,
+        "AGRI-049": 2,
+        "AGRI-080": 2,
+        "AGRI-004": 1,
+        "AGRI-038": 1,
+        "AGRI-041": 1,
+        "AGRI-043": 1,
+        "AGRI-006": 1,
+        "AGRI-012": 1,
+        "AGRI-081": 1,
+        "AGRI-086": 0,
+        "AGRI-089": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-040"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-033",
+        "AGRI-034",
+        "AGRI-036",
+        "AGRI-037",
+        "AGRI-040",
+        "AGRI-042",
+        "AGRI-044",
+        "AGRI-047",
+        "AGRI-048",
+        "AGRI-049",
+        "AGRI-080"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-006",
+        "AGRI-012",
+        "AGRI-038",
+        "AGRI-041",
+        "AGRI-043",
+        "AGRI-081"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086",
+        "AGRI-089"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-033",
+        "AGRI-034",
+        "AGRI-036"
+      ],
+      "n_labelled": 21,
+      "n_relevant": 12,
+      "breadth": "broad"
+    },
+    {
+      "query": "rainfed farming adaptation strategies",
+      "topic": "drought_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-049": 3,
+        "AGRI-006": 3,
+        "AGRI-036": 2,
+        "AGRI-038": 2,
+        "AGRI-039": 2,
+        "AGRI-044": 2,
+        "AGRI-045": 2,
+        "AGRI-040": 2,
+        "AGRI-080": 2,
+        "AGRI-012": 2,
+        "AGRI-005": 1,
+        "AGRI-033": 1,
+        "AGRI-046": 1,
+        "AGRI-083": 1,
+        "AGRI-070": 1,
+        "AGRI-050": 0,
+        "AGRI-058": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-006",
+        "AGRI-049"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-006",
+        "AGRI-012",
+        "AGRI-036",
+        "AGRI-038",
+        "AGRI-039",
+        "AGRI-040",
+        "AGRI-044",
+        "AGRI-045",
+        "AGRI-049",
+        "AGRI-080"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-033",
+        "AGRI-046",
+        "AGRI-070",
+        "AGRI-083"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-050",
+        "AGRI-058"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-036"
+      ],
+      "n_labelled": 17,
+      "n_relevant": 10,
+      "breadth": "broad"
+    },
+    {
+      "query": "drip irrigation water saving",
+      "topic": "irrigation",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-007": 3,
+        "AGRI-050": 3,
+        "AGRI-058": 2,
+        "AGRI-065": 2,
+        "AGRI-066": 2,
+        "AGRI-053": 1,
+        "AGRI-054": 1,
+        "AGRI-008": 1,
+        "AGRI-051": 1,
+        "AGRI-087": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-007",
+        "AGRI-050"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-007",
+        "AGRI-050",
+        "AGRI-058",
+        "AGRI-065",
+        "AGRI-066"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-008",
+        "AGRI-051",
+        "AGRI-053",
+        "AGRI-054"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-087"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-007",
+        "AGRI-050"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "smart irrigation sensors scheduling",
+      "topic": "irrigation",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-008": 3,
+        "AGRI-062": 3,
+        "AGRI-051": 2,
+        "AGRI-055": 2,
+        "AGRI-059": 2,
+        "AGRI-058": 2,
+        "AGRI-007": 1,
+        "AGRI-050": 1,
+        "AGRI-037": 1,
+        "AGRI-018": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-008",
+        "AGRI-062"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-008",
+        "AGRI-051",
+        "AGRI-055",
+        "AGRI-058",
+        "AGRI-059",
+        "AGRI-062"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-007",
+        "AGRI-037",
+        "AGRI-050"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-051"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "groundwater depletion management",
+      "topic": "irrigation",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-009": 3,
+        "AGRI-052": 3,
+        "AGRI-056": 2,
+        "AGRI-063": 2,
+        "AGRI-060": 2,
+        "AGRI-026": 1,
+        "AGRI-031": 1,
+        "AGRI-066": 1,
+        "AGRI-086": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-009",
+        "AGRI-052"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-009",
+        "AGRI-052",
+        "AGRI-056",
+        "AGRI-060",
+        "AGRI-063"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-026",
+        "AGRI-031",
+        "AGRI-066"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-052"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "canal water distribution equity",
+      "topic": "irrigation",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-061": 3,
+        "AGRI-060": 2,
+        "AGRI-031": 2,
+        "AGRI-056": 2,
+        "AGRI-063": 1,
+        "AGRI-009": 1,
+        "AGRI-065": 1,
+        "AGRI-035": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-061"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-031",
+        "AGRI-056",
+        "AGRI-060",
+        "AGRI-061"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-009",
+        "AGRI-063",
+        "AGRI-065"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-035"
+      ],
+      "short_relevant_doc_ids": [],
+      "n_labelled": 8,
+      "n_relevant": 4,
+      "breadth": "narrow"
+    },
+    {
+      "query": "irrigation water quality and salinity",
+      "topic": "irrigation",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-064": 3,
+        "AGRI-022": 3,
+        "AGRI-057": 2,
+        "AGRI-060": 2,
+        "AGRI-032": 2,
+        "AGRI-003": 2,
+        "AGRI-026": 1,
+        "AGRI-031": 1,
+        "AGRI-053": 1,
+        "AGRI-089": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-022",
+        "AGRI-064"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-003",
+        "AGRI-022",
+        "AGRI-032",
+        "AGRI-057",
+        "AGRI-060",
+        "AGRI-064"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-026",
+        "AGRI-031",
+        "AGRI-053"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-089"
+      ],
+      "short_relevant_doc_ids": [],
+      "n_labelled": 10,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "nitrogen use efficiency",
+      "topic": "crop_productivity",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-067": 3,
+        "AGRI-071": 3,
+        "AGRI-011": 2,
+        "AGRI-053": 2,
+        "AGRI-082": 2,
+        "AGRI-073": 1,
+        "AGRI-075": 1,
+        "AGRI-078": 1,
+        "AGRI-074": 1,
+        "AGRI-086": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-067",
+        "AGRI-071"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-053",
+        "AGRI-067",
+        "AGRI-071",
+        "AGRI-082"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-073",
+        "AGRI-074",
+        "AGRI-075",
+        "AGRI-078"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-053",
+        "AGRI-067"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "yield gap analysis",
+      "topic": "crop_productivity",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-072": 3,
+        "AGRI-068": 3,
+        "AGRI-076": 2,
+        "AGRI-025": 2,
+        "AGRI-010": 2,
+        "AGRI-083": 2,
+        "AGRI-081": 1,
+        "AGRI-082": 1,
+        "AGRI-040": 1,
+        "AGRI-050": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-068",
+        "AGRI-072"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-010",
+        "AGRI-025",
+        "AGRI-068",
+        "AGRI-072",
+        "AGRI-076",
+        "AGRI-083"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-040",
+        "AGRI-081",
+        "AGRI-082"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-050"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-068"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "micronutrient deficiency in crops",
+      "topic": "crop_productivity",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-075": 3,
+        "AGRI-011": 2,
+        "AGRI-078": 2,
+        "AGRI-071": 2,
+        "AGRI-079": 1,
+        "AGRI-082": 1,
+        "AGRI-073": 1,
+        "AGRI-061": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-075"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-071",
+        "AGRI-075",
+        "AGRI-078"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-073",
+        "AGRI-079",
+        "AGRI-082"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-061"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-011"
+      ],
+      "n_labelled": 8,
+      "n_relevant": 4,
+      "breadth": "narrow"
+    },
+    {
+      "query": "factors affecting crop productivity",
+      "topic": "crop_productivity",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-010": 3,
+        "AGRI-083": 3,
+        "AGRI-072": 2,
+        "AGRI-076": 2,
+        "AGRI-011": 2,
+        "AGRI-071": 2,
+        "AGRI-078": 2,
+        "AGRI-082": 2,
+        "AGRI-068": 2,
+        "AGRI-081": 2,
+        "AGRI-080": 2,
+        "AGRI-012": 2,
+        "AGRI-025": 2,
+        "AGRI-005": 1,
+        "AGRI-049": 1,
+        "AGRI-070": 1,
+        "AGRI-074": 1,
+        "AGRI-079": 1,
+        "AGRI-086": 0,
+        "AGRI-050": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-010",
+        "AGRI-083"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-010",
+        "AGRI-011",
+        "AGRI-012",
+        "AGRI-025",
+        "AGRI-068",
+        "AGRI-071",
+        "AGRI-072",
+        "AGRI-076",
+        "AGRI-078",
+        "AGRI-080",
+        "AGRI-081",
+        "AGRI-082",
+        "AGRI-083"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-049",
+        "AGRI-070",
+        "AGRI-074",
+        "AGRI-079"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-050",
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-068"
+      ],
+      "n_labelled": 20,
+      "n_relevant": 13,
+      "breadth": "broad"
+    },
+    {
+      "query": "heat stress and grain filling",
+      "topic": "crop_productivity",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-077": 3,
+        "AGRI-069": 3,
+        "AGRI-012": 2,
+        "AGRI-048": 2,
+        "AGRI-073": 2,
+        "AGRI-080": 1,
+        "AGRI-005": 1,
+        "AGRI-052": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-069",
+        "AGRI-077"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-012",
+        "AGRI-048",
+        "AGRI-069",
+        "AGRI-073",
+        "AGRI-077"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-080"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-052"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-069"
+      ],
+      "n_labelled": 8,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "pest resistant rice varieties",
+      "topic": "pest_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-013": 3,
+        "AGRI-084": 3,
+        "AGRI-088": 2,
+        "AGRI-091": 2,
+        "AGRI-098": 2,
+        "AGRI-093": 1,
+        "AGRI-096": 1,
+        "AGRI-002": 1,
+        "AGRI-050": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-013",
+        "AGRI-084"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-013",
+        "AGRI-084",
+        "AGRI-088",
+        "AGRI-091",
+        "AGRI-098"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-002",
+        "AGRI-093",
+        "AGRI-096"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-050"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-013",
+        "AGRI-084"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "biological control natural enemies",
+      "topic": "pest_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-015": 3,
+        "AGRI-090": 3,
+        "AGRI-086": 2,
+        "AGRI-095": 2,
+        "AGRI-099": 2,
+        "AGRI-014": 1,
+        "AGRI-100": 1,
+        "AGRI-085": 1,
+        "AGRI-018": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-015",
+        "AGRI-090"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-015",
+        "AGRI-086",
+        "AGRI-090",
+        "AGRI-095",
+        "AGRI-099"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-014",
+        "AGRI-085",
+        "AGRI-100"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-086"
+      ],
+      "n_labelled": 9,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "resistance durability and gene pyramiding",
+      "topic": "pest_resistance",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-091": 3,
+        "AGRI-088": 3,
+        "AGRI-096": 2,
+        "AGRI-013": 2,
+        "AGRI-098": 2,
+        "AGRI-093": 2,
+        "AGRI-084": 1,
+        "AGRI-087": 1,
+        "AGRI-029": 1,
+        "AGRI-051": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-088",
+        "AGRI-091"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-013",
+        "AGRI-088",
+        "AGRI-091",
+        "AGRI-093",
+        "AGRI-096",
+        "AGRI-098"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-029",
+        "AGRI-084",
+        "AGRI-087"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-051"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-013"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "integrated pest management adoption",
+      "topic": "pest_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-014": 3,
+        "AGRI-094": 3,
+        "AGRI-100": 2,
+        "AGRI-085": 2,
+        "AGRI-089": 2,
+        "AGRI-090": 2,
+        "AGRI-015": 2,
+        "AGRI-098": 2,
+        "AGRI-092": 2,
+        "AGRI-099": 2,
+        "AGRI-013": 1,
+        "AGRI-086": 1,
+        "AGRI-087": 1,
+        "AGRI-096": 1,
+        "AGRI-097": 1,
+        "AGRI-018": 0,
+        "AGRI-050": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-014",
+        "AGRI-094"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-014",
+        "AGRI-015",
+        "AGRI-085",
+        "AGRI-089",
+        "AGRI-090",
+        "AGRI-092",
+        "AGRI-094",
+        "AGRI-098",
+        "AGRI-099",
+        "AGRI-100"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-013",
+        "AGRI-086",
+        "AGRI-087",
+        "AGRI-096",
+        "AGRI-097"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018",
+        "AGRI-050"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-085"
+      ],
+      "n_labelled": 17,
+      "n_relevant": 10,
+      "breadth": "broad"
+    },
+    {
+      "query": "pest monitoring and surveillance",
+      "topic": "pest_resistance",
+      "word_count": 4,
+      "relevance": {
+        "AGRI-092": 3,
+        "AGRI-097": 3,
+        "AGRI-089": 2,
+        "AGRI-087": 2,
+        "AGRI-085": 2,
+        "AGRI-014": 2,
+        "AGRI-086": 1,
+        "AGRI-098": 1,
+        "AGRI-094": 1,
+        "AGRI-018": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-092",
+        "AGRI-097"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-014",
+        "AGRI-085",
+        "AGRI-087",
+        "AGRI-089",
+        "AGRI-092",
+        "AGRI-097"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-086",
+        "AGRI-094",
+        "AGRI-098"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-085",
+        "AGRI-087"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "water use efficiency",
+      "topic": "cross_topic",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-042": 3,
+        "AGRI-040": 3,
+        "AGRI-007": 2,
+        "AGRI-037": 2,
+        "AGRI-005": 2,
+        "AGRI-066": 2,
+        "AGRI-054": 2,
+        "AGRI-055": 2,
+        "AGRI-044": 2,
+        "AGRI-036": 2,
+        "AGRI-004": 2,
+        "AGRI-050": 1,
+        "AGRI-008": 1,
+        "AGRI-051": 1,
+        "AGRI-049": 1,
+        "AGRI-058": 1,
+        "AGRI-065": 1,
+        "AGRI-086": 0,
+        "AGRI-018": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-040",
+        "AGRI-042"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-005",
+        "AGRI-007",
+        "AGRI-036",
+        "AGRI-037",
+        "AGRI-040",
+        "AGRI-042",
+        "AGRI-044",
+        "AGRI-054",
+        "AGRI-055",
+        "AGRI-066"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-008",
+        "AGRI-049",
+        "AGRI-050",
+        "AGRI-051",
+        "AGRI-058",
+        "AGRI-065"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018",
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-004",
+        "AGRI-007",
+        "AGRI-036"
+      ],
+      "n_labelled": 19,
+      "n_relevant": 11,
+      "breadth": "broad"
+    },
+    {
+      "query": "sustainable farming practices",
+      "topic": "cross_topic",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-006": 3,
+        "AGRI-015": 2,
+        "AGRI-049": 2,
+        "AGRI-044": 2,
+        "AGRI-009": 2,
+        "AGRI-078": 2,
+        "AGRI-082": 2,
+        "AGRI-003": 2,
+        "AGRI-100": 2,
+        "AGRI-090": 2,
+        "AGRI-070": 2,
+        "AGRI-074": 2,
+        "AGRI-066": 2,
+        "AGRI-014": 1,
+        "AGRI-028": 1,
+        "AGRI-023": 1,
+        "AGRI-056": 1,
+        "AGRI-083": 1,
+        "AGRI-012": 1,
+        "AGRI-069": 0,
+        "AGRI-087": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-006"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-003",
+        "AGRI-006",
+        "AGRI-009",
+        "AGRI-015",
+        "AGRI-044",
+        "AGRI-049",
+        "AGRI-066",
+        "AGRI-070",
+        "AGRI-074",
+        "AGRI-078",
+        "AGRI-082",
+        "AGRI-090",
+        "AGRI-100"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-012",
+        "AGRI-014",
+        "AGRI-023",
+        "AGRI-028",
+        "AGRI-056",
+        "AGRI-083"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-069",
+        "AGRI-087"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-070"
+      ],
+      "n_labelled": 21,
+      "n_relevant": 13,
+      "breadth": "broad"
+    },
+    {
+      "query": "deficit irrigation scheduling",
+      "topic": "cross_topic",
+      "word_count": 3,
+      "relevance": {
+        "AGRI-037": 3,
+        "AGRI-055": 2,
+        "AGRI-051": 2,
+        "AGRI-005": 2,
+        "AGRI-048": 2,
+        "AGRI-008": 1,
+        "AGRI-062": 1,
+        "AGRI-040": 1,
+        "AGRI-044": 1,
+        "AGRI-086": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-037"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-037",
+        "AGRI-048",
+        "AGRI-051",
+        "AGRI-055"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-008",
+        "AGRI-040",
+        "AGRI-044",
+        "AGRI-062"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-051"
+      ],
+      "n_labelled": 10,
+      "n_relevant": 5,
+      "breadth": "narrow"
+    },
+    {
+      "query": "soil organic matter and fertility",
+      "topic": "cross_topic",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-082": 3,
+        "AGRI-078": 3,
+        "AGRI-023": 2,
+        "AGRI-044": 2,
+        "AGRI-070": 2,
+        "AGRI-011": 2,
+        "AGRI-028": 1,
+        "AGRI-071": 1,
+        "AGRI-079": 1,
+        "AGRI-032": 1,
+        "AGRI-086": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-078",
+        "AGRI-082"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-023",
+        "AGRI-044",
+        "AGRI-070",
+        "AGRI-078",
+        "AGRI-082"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-028",
+        "AGRI-032",
+        "AGRI-071",
+        "AGRI-079"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-086"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-011",
+        "AGRI-070"
+      ],
+      "n_labelled": 11,
+      "n_relevant": 6,
+      "breadth": "narrow"
+    },
+    {
+      "query": "climate change impact on agriculture",
+      "topic": "cross_topic",
+      "word_count": 5,
+      "relevance": {
+        "AGRI-012": 3,
+        "AGRI-006": 2,
+        "AGRI-080": 2,
+        "AGRI-073": 2,
+        "AGRI-069": 2,
+        "AGRI-077": 2,
+        "AGRI-026": 2,
+        "AGRI-045": 2,
+        "AGRI-039": 2,
+        "AGRI-049": 2,
+        "AGRI-005": 1,
+        "AGRI-048": 1,
+        "AGRI-040": 1,
+        "AGRI-083": 1,
+        "AGRI-100": 1,
+        "AGRI-050": 0,
+        "AGRI-018": 0
+      },
+      "highly_relevant_doc_ids": [
+        "AGRI-012"
+      ],
+      "relevant_doc_ids": [
+        "AGRI-006",
+        "AGRI-012",
+        "AGRI-026",
+        "AGRI-039",
+        "AGRI-045",
+        "AGRI-049",
+        "AGRI-069",
+        "AGRI-073",
+        "AGRI-077",
+        "AGRI-080"
+      ],
+      "partially_relevant_doc_ids": [
+        "AGRI-005",
+        "AGRI-040",
+        "AGRI-048",
+        "AGRI-083",
+        "AGRI-100"
+      ],
+      "explicit_zero_doc_ids": [
+        "AGRI-018",
+        "AGRI-050"
+      ],
+      "short_relevant_doc_ids": [
+        "AGRI-069"
+      ],
+      "n_labelled": 17,
+      "n_relevant": 10,
+      "breadth": "broad"
+    }
+  ]
+}

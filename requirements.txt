@@ -1,0 +1,28 @@
+# AgriSearch Intelligence — Python dependencies
+# Target interpreter: Python 3.12 (torch / chromadb wheels are unreliable on 3.14)
+
+# ---- UI ----
+streamlit>=1.40,<2.0
+plotly>=5.24,<7.0
+
+# ---- Embeddings / reranking ----
+# sentence-transformers pulls in torch + transformers.
+sentence-transformers>=3.3,<6.0
+
+# ---- Vector store ----
+chromadb>=0.5.20,<2.0
+
+# ---- Document processing ----
+pymupdf>=1.24,<2.0
+reportlab>=4.2,<5.0
+
+# ---- Data ----
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+
+# ---- Config / HTTP (provider-independent LLM client) ----
+python-dotenv>=1.0,<2.0
+requests>=2.32,<3.0
+
+# ---- Tests ----
+pytest>=8.3,<9.0
