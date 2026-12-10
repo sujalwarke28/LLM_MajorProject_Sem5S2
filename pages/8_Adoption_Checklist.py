@@ -188,7 +188,7 @@ CHECKLIST: list[dict] = [
             "after 280,000 documents have been indexed the wrong way."
         ),
         "project": (
-            "46 hand-authored queries with graded relevance labels live in "
+            "30 hand-authored queries with graded relevance labels live in "
             "data/_corpus/relevance_judgements.json, and the Experiment Lab evaluates "
             "every configuration against them. The results are reported honestly, "
             "including the finding that this corpus is too small and too topically "

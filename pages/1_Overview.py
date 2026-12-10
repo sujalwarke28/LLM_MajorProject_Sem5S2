@@ -80,7 +80,7 @@ f"Abstracts {summary['min_words']}-{summary['max_words']} words "
 f"(average {summary['mean_words']})",
 f"{summary['n_short_under_150']} short abstracts under "
 f"{bd.SHORT_ABSTRACT_WORD_THRESHOLD} words",
-"46 hand-authored queries with graded relevance labels",
+"30 hand-authored queries with graded relevance labels",
 "Additional PDFs can be uploaded and indexed",
 ])}
 </div>""",

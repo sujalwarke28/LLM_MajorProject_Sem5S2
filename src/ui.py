@@ -567,7 +567,7 @@ _PROVENANCE_DEFAULT_NOTE = {
         "given and are never recomputed here."
     ),
     "local": (
-        "These figures were measured by this application on its own 15-document synthetic "
+        "These figures were measured by this application on its own 100-document synthetic "
         "demonstration corpus, using hand-authored relevance labels. They illustrate the "
         "same mechanisms at small scale and do not reproduce the original benchmark."
     ),
